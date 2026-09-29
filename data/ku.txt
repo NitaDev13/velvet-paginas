@@ -1,0 +1,61 @@
+// ============================================================================
+//  Velvet Pages · cuáles de tus libros están en Kindle Unlimited
+// ============================================================================
+//
+//  CÓMO SE RELLENA
+//  ---------------
+//  Un título por línea, tal cual lo escribas. Da igual cómo: el script ignora
+//  mayúsculas, tildes y signos, y admite el nombre de la saga.
+//
+//      Culpables                       marca la trilogía entera
+//      Culpables (Culpables 1)         marca solo el primero
+//      Meses a tu lado 2
+//      un cuento perfecto              en minúscula y sin tilde funciona igual
+//
+//  Las líneas que empiezan por «//» o por «--» se ignoran, así que puedes
+//  dejar notas arriba. Lo que no escribas aquí significa que no está en
+//  Kindle Unlimited: no hace falta poner «no».
+//
+//  ESTE FICHERO SE GENERA SOLO
+//  ---------------------------
+//  Si rellenas la tabla ENLACES-AMAZON.md y ejecutas
+//
+//      node tools/enlaces-amazon.mjs --leer
+//
+//  este fichero se reescribe con lo que hayas marcado allí. Si lo editas a mano
+//  y luego usas la tabla, lo que hubieras escrito a mano se pierde. Para
+//  escribir a mano, borra antes la tabla o no uses la tabla en esa vuelta.
+//
+//  DESPUÉS, EN LA CARPETA DEL PROYECTO
+//  ------------------------------------
+//      npm run marcar-ku            dice qué reconoce y qué no, no toca nada
+//      npm run marcar-ku --write    lo aplica al catálogo
+//      npm run build                para verlo en la web
+//
+//  Para deshacerlo: quita el título de esta lista y ejecuta los dos comandos.
+//  Con la lista vacía se quitan todas las etiquetas, que es lo único que
+//  significa que no haya ningún título.
+//
+//  POR QUÉ NO SE SABE SOLO
+//  ----------------------
+//  Se buscó automatizar y no hay por dónde. El 25 de septiembre de 2026:
+//  la ficha de producto de Amazon devuelve 404 a una petición automática y su
+//  propia página dice que no se permite el acceso automatizado; la búsqueda
+//  contesta una vez y a partir de la segunda da 503; los nodos de más vendidos
+//  devuelven la carcasa vacía; Fnac y Kobo devuelven 403 y Casa del Libro 404.
+//
+//  Ponerlo a ojo tampoco valdría. Si un libro aparece marcado y no está en
+//  Kindle Unlimited, quien ha pulsado por eso no encuentra lo que buscaba, que es
+//  la peor forma de perder a una lectora.
+//
+//  AVISO
+//  -----
+//  Amazon mete y saca libros del programa cuando quiere, sin avisar. Esta lista
+//  hay que repasarla cada pocos meses o se queda mintiendo. Cuando la ficha
+//  lleva la fecha de revisión al lado del título, es porque alguien la miró
+//  ese día.
+//
+// ============================================================================
+//
+// Empieza a escribir aquí debajo, un título por línea.
+//

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" role="img" aria-labelledby="title desc">
+  <title id="title">Velvet Pages</title>
+  <desc id="desc">Logotipo editorial Velvet Pages</desc>
+  <rect width="640" height="180" rx="28" fill="#100c12"/>
+  <circle cx="92" cy="90" r="58" fill="#24131f" stroke="#d9b878" stroke-width="2"/>
+  <path d="M67 52v54c0 21 11 31 28 31 17 0 28-10 28-31V52h-15v52c0 12-4 19-13 19-9 0-13-7-13-19V52H67Z" fill="#f7f1f0"/>
+  <path d="M66 55h58M66 126h58" stroke="#e5486e" stroke-width="3" stroke-linecap="round"/>
+  <text x="174" y="99" fill="#f7f1f0" font-family="Georgia, serif" font-size="56" letter-spacing="3">VELVET</text>
+  <text x="178" y="133" fill="#d9b878" font-family="Arial, sans-serif" font-size="17" letter-spacing="8">PAGES</text>
+</svg>

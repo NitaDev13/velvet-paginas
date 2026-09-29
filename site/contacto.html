@@ -1,0 +1,68 @@
+<h1 class="font-display text-4xl">Contacto y propuesta de libros</h1>
+<p class="mt-2 text-xs tracking-widest text-velvet-400">Contesto en dos o tres días. Las correcciones de dato suelen resolverse el mismo día.</p>
+
+<div class="mt-10 space-y-10 text-sm text-stone-300">
+
+  <section aria-labelledby="form-title">
+    <h2 id="form-title" class="font-display text-2xl text-stone-50">Escríbeme</h2>
+    <p class="mt-3 leading-7">No hace falta cuenta ni registro. Se manda directamente a mi correo y no sale de ahí. Si algo falla, la página te lo dirá y podrás abrir tu programa de correo con el mensaje ya escrito, para que no te quedes sin poder escribir.</p>
+
+    <form id="contacto" class="mt-6 space-y-4" novalidate>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label for="c-nombre" class="mb-1.5 block text-xs text-stone-400">Tu nombre o apodo <span class="text-stone-600">(opcional)</span></label>
+          <input id="c-nombre" name="nombre" type="text" maxlength="80" autocomplete="nickname" class="min-h-11 w-full rounded-xl border border-white/10 bg-white/5 px-3 text-sm text-stone-100 outline-none transition placeholder:text-stone-600 focus:border-velvet-500">
+        </div>
+        <div>
+          <label for="c-email" class="mb-1.5 block text-xs text-stone-400">Tu correo <span class="text-stone-600">(solo si quieres que te conteste)</span></label>
+          <input id="c-email" name="email" type="email" maxlength="120" autocomplete="email" class="min-h-11 w-full rounded-xl border border-white/10 bg-white/5 px-3 text-sm text-stone-100 outline-none transition placeholder:text-stone-600 focus:border-velvet-500">
+        </div>
+      </div>
+
+      <div>
+        <label for="c-mensaje" class="mb-1.5 block text-xs text-stone-400">Tu mensaje</label>
+        <textarea id="c-mensaje" name="mensaje" rows="6" maxlength="3000" required class="w-full rounded-xl border border-white/10 bg-white/5 p-3 text-sm leading-6 text-stone-100 outline-none transition placeholder:text-stone-600 focus:border-velvet-500" placeholder="Si propones un libro, título y ISBN al menos."></textarea>
+      </div>
+
+      <!-- Trampa para robots. Invisible para las personas, y si se rellena no
+           se manda nada. No se mira, ni se manda, ni se guarda. -->
+      <div class="hidden" aria-hidden="true">
+        <label for="c-trampa">No rellenes esto</label>
+        <input id="c-trampa" name="sitio" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3">
+        <button type="submit" class="btn btn-primary" data-enviar>Enviar</button>
+        <p id="c-estado" class="text-xs text-stone-400" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+  </section>
+
+  <section aria-labelledby="autora-title">
+    <h2 id="autora-title" class="font-display text-2xl text-stone-50">Si eres autora o editorial</h2>
+    <p class="mt-3 leading-7">Mándame la información que quieras:</p>
+    <ul class="mt-3 list-disc space-y-2 pl-5 leading-7">
+      <li>título;</li>
+      <li>nombre de la autora o autor;</li>
+      <li>ISBN y editorial;</li>
+      <li>una sinopsis</li>
+      <li>si el libro tiene escenas y cómo se cierran: puerta cerrada, fade to black o en página;</li>
+      <li>cómo acaba: HEA, HFN o abierto;</li>
+      <li>avisos de contenido que consideres importantes;</li>
+      <li>enlace a la web oficial, amazon o a la ficha de la editorial.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="lectora-title">
+    <h2 id="lectora-title" class="font-display text-2xl text-stone-50">Si eres lectora</h2>
+    <p class="mt-3 leading-7">Puedes escribirme para:</p>
+    <ul class="mt-3 list-disc space-y-2 pl-5 leading-7">
+      <li>corregir un dato (nivel de spicy, editorial, año, portada que no carga, sinopsis que cambia según la edición);</li>
+      <li>proponer un libro que falte, sobre todo de autoras que te gusten;</li>
+      <li>señalar una portada que sea la de otra edición o de otro país;</li>
+      <li>proponer un trope, un aviso o un filtro que no exista y que te serviría;</li>
+      <li>avisar de que algo no funciona.</li>
+    </ul>
+  </section>
+
+</div>

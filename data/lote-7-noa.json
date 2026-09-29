@@ -1,0 +1,51 @@
+{
+  "_nota": "Los dos libros que faltaban de la saga Cuentos y secretos de Noa Xireau. Teniamos el 3 y el 4, y la saga son cuatro. Las dos sinopsis son el texto de la editorial, no un resumen: la del 1 aparece igual, palabra por palabra, en dos reseñas distintas, y la del 2 estaba en la ficha de la libreria. El nivel de spicy lo ha puesto la autora de la web, no una medicion.",
+
+  "books": [
+    {
+      "id": "el-cuento-de-la-bestia",
+      "title": "El cuento de la bestia",
+      "author": "noa-xireau",
+      "coAuthors": [],
+      "status": "published",
+      "series": { "name": "Cuentos y secretos", "order": 1 },
+      "publication": { "year": 2016, "publisher": "Createspace", "isbn13": "9781537709086", "pages": 372 },
+      "genres": ["paranormal", "romance-erotico", "romance-contemporaneo"],
+      "tropes": ["enemies-to-lovers", "captive", "tension", "high-heat"],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": { "level": 5, "of": 5, "door": "UNKNOWN", "source": "user", "votes": 0, "mean": null, "conflict": false },
+      "sinopsis": "Convertirse en regalo para un todopoderoso rey de otra dimensión, que creía que podía hacer con ella lo que le diera la gana, no era precisamente el cuento de princesas con el que Anabel había soñado desde niña. Claro que tampoco había esperado nunca encontrarse a un atractivo vampiro aguardándola impaciente en su cama.\n\nEn el momento en que una hermosa humana —más desvestida que vestida— le vomitó encima, Azrael supo que el regalo de Neva traía gato encerrado. Necesitaba descubrir por qué la bruja le había regalado una humana encantada que le hacía querer olvidarse de todo excepto de tenerla entre sus brazos. Completamente seguro de que con sus siglos de disciplina como rey, resistirse a una mujer encantada no iba a suponerle problemas, solo necesitaba seguirle el juego a ella y a Neva para descubrir dónde estaba la trampa que le habían puesto.\n\nFácil, ¿verdad? Demasiado fácil, quizás.",
+      "protagonists": [
+        "Anabel: una mujer de nuestro tiempo que cae en otra dimensión y no piensa dejar de ser quien es.",
+        "Azrael: rey de los vampiros de esa dimensión, duro, luchador y protector de su pueblo."
+      ],
+      "setting": ["otra dimensión"],
+      "themes": ["brujas", "reyes", "esclavitud", "libertad"],
+      "asin": "1537709089"
+    },
+
+    {
+      "id": "el-cuento-del-lobo",
+      "title": "El cuento del Lobo",
+      "author": "noa-xireau",
+      "coAuthors": [],
+      "status": "published",
+      "series": { "name": "Cuentos y secretos", "order": 2 },
+      "publication": { "year": 2019, "publisher": null, "isbn13": null, "pages": null },
+      "genres": ["paranormal", "romance-erotico", "romance-contemporaneo"],
+      "tropes": ["enemies-to-lovers", "forced-proximity", "tension", "high-heat"],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": { "level": 5, "of": 5, "door": "UNKNOWN", "source": "user", "votes": 0, "mean": null, "conflict": false },
+      "sinopsis": "¿Quién podría haberle avisado de que un simple baile, joyas y gemas preciosas podrían cambiar todo su futuro… de nuevo?\n\nA Belén nunca le había gustado el cuento de Caperucita Roja, de hecho, lo odiaba. Estaba hasta las narices de que la compararan con una niñata tonta y caprichosa con capa solo por tener el cabello cobrizo. Era huérfana, las flores le producían alergia y ver un lobo de lejos la habría hecho salir huyendo o sacar una escopeta para matarlo. Probablemente, lo segundo, porque si algo había aprendido de su secuestro en la otra dimensión era que cualquier cosa era posible, y solo Dios sabía en qué más podía convertirse una de esas bestias peludas con colmillos y ojos luminosos.\n\nPuede que, si no le hubiera tenido tanta tirria al dichoso cuento de Caperucita, se hubiera dado cuenta del mensaje que escondía: «No te desvíes de tu camino y ve derecho a tu destino»; pero ya era tarde para eso. Solo ella podía acabar encerrada en la celda de un apestoso sótano con un chucho gruñón como única compañía, en tanto que sus sueños seguían siendo invadidos noche tras noche por el único hombre capaz de convertir el odio en la pasión más desenfrenada y el desdén, en pura necesidad.\n\n◆ Esta es la historia de Cael y Belén. A pesar de pertenecer a una serie, se trata de un romance independiente. No es necesario haber leído el anterior para disfrutar de este libro, aunque se recomienda leerlos en orden.",
+      "protagonists": [
+        "Belén: huérfana, pelirroja, con alergia a las flores y una aversión declarada a los cuentos de hadas.",
+        "Cael: un hombre que convierte el odio en pasión, y que aparece en sus sueños todas las noches."
+      ],
+      "setting": [],
+      "themes": ["caperucita roja", "cautiverio", "odio que se vuelve deseo"],
+      "asin": "B07PH2SB3V"
+    }
+  ]
+}

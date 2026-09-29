@@ -1,0 +1,926 @@
+{
+  "schemaVersion": "2.0.0",
+  "note": "Taxonomía canónica de Velvet Pages. Los ids son la clave interna; 'es' es lo que ve la lectora; 'gloss' alimenta las páginas 'qué es X' y los tooltips. 'aliases' absorbe la variación que traía el catálogo viejo para poder migrar sin perder nada.",
+  "genres": [
+    {
+      "id": "romance-contemporaneo",
+      "es": "Romance contemporáneo",
+      "en": "Contemporary romance",
+      "gloss": "Amor en el mundo real, sin magia ni nada sobrenatural: trabajo, familia, decisiones adultas, conversaciones incómodas y planes que se tuercen.",
+      "aliases": [
+        "Romance contemporáneo",
+        "romance contemporáneo",
+        "Romance",
+        "romance",
+        "Contemporáneo"
+      ],
+      "plain": "Amor en el mundo real"
+    },
+    {
+      "id": "new-adult",
+      "es": "New Adult",
+      "en": "New Adult",
+      "gloss": "Primeras etapas de la vida adulta, sobre los veinte y tantos. Más libertad y lenguaje actual que el YA, y el amor forma parte de la trama real.",
+      "aliases": [
+        "New Adult",
+        "new adult",
+        "NA"
+      ],
+      "plain": "Los primeros veinte y tantos"
+    },
+    {
+      "id": "dark-romance",
+      "es": "Dark romance",
+      "en": "Dark romance",
+      "gloss": "El amor llega acompañado de obsesión, control o violencia: personajes éticamente dudosos, relaciones tóxicas y decisiones que no deberías aprobar. No es erótica: la gracia está en el dolor bonito.",
+      "aliases": [
+        "Dark romance",
+        "dark romance",
+        "Romance oscuro",
+        "romance oscuro"
+      ],
+      "plain": "Romance oscuro"
+    },
+    {
+      "id": "romance-erotico",
+      "es": "Romance erótico",
+      "en": "Erotic romance",
+      "gloss": "El sexo no es un adorno de la historia: es parte de lo que pasa y de lo que cambia. Entra en la nota de los dos con el mismo nombre porque no hay manera honesta de separarlos. Lo que sí se apunta aparte es el tipo de escena, que es otra cosa: un 5 a puerta cerrada no es lo mismo que un 5 en página.",
+      "aliases": [
+        "Romance erótico",
+        "romance erótico",
+        "Erotico",
+        "erotico",
+        "Spicy",
+        "spicy",
+        "Erótico",
+        "Novela erótica"
+      ],
+      "plain": "El sexo está en la trama"
+    },
+    {
+      "id": "paranormal",
+      "es": "Paranormal",
+      "en": "Paranormal romance",
+      "gloss": "El mundo real se mantiene y lo imposible se cuela en él: vampiros, lobos, hadas, demonios, magia urbana, Pactos con entidades.",
+      "aliases": [
+        "Paranormal",
+        "paranormal",
+        "Urban fantasy",
+        "Fantasia",
+        "fantasía",
+        "Fantasía"
+      ],
+      "plain": "Con lo sobrenatural"
+    },
+    {
+      "id": "romance-juvenil",
+      "es": "Romance juvenil",
+      "en": "Young adult",
+      "gloss": "Primeros amores, identidad, instituto y familia. Mucho angst, muy poco poder adulto, y por eso mismo engancha tanto.",
+      "aliases": [
+        "Romance juvenil",
+        "romance juvenil",
+        "juvenil",
+        "YA"
+      ],
+      "plain": "Para jóvenes"
+    },
+    {
+      "id": "fantasia",
+      "es": "Fantasía",
+      "en": "Fantasy",
+      "gloss": "Fantasía donde el amor no es el eje. Se incluye cuando la historia tiene proyección de mundo más allá de la relación.",
+      "aliases": [
+        "Fantasía",
+        "fantasía"
+      ],
+      "plain": "Fantasía"
+    },
+    {
+      "id": "romantasy",
+      "es": "Romantasy",
+      "en": "Romantasy",
+      "plain": "Fantasía con romance",
+      "gloss": "Hay un mundo mágico, con su propia regla, y la historia de amor va dentro de él. No es fantasy con un romance pegado: es la misma trama contada de otra manera. Si lo que buscas es la magia en sí y el amor es lo de menos, mira fantasía.",
+      "aliases": [
+        "Romantasy",
+        "romantasy",
+        "Fantasía con romance",
+        "fantasia con romance",
+        "Fantasía y romance",
+        "Fantasy romance"
+      ]
+    }
+  ],
+  "tropes": [
+    {
+      "id": "slow-burn",
+      "es": "Slow burn",
+      "en": "Slow burn",
+      "gloss": "La tensión se cocina durante páginas. No hay sexo ni casi besos hasta bien entrada la historia, y por eso cuando llega pega más fuerte. A fuego lento.",
+      "aliases": [
+        "Slow burn",
+        "slow burn",
+        "Slowburn",
+        "slowburn"
+      ],
+      "plain": "A fuego lento"
+    },
+    {
+      "id": "enemies-to-lovers",
+      "es": "Enemies to lovers",
+      "en": "Enemies to lovers",
+      "gloss": "Se detestan o desconfían el uno del otro y todo va girando hasta acabar en otra cosa. Funciona cuando el odio tiene un motivo concreto.",
+      "aliases": [
+        "Enemies to lovers",
+        "enemies to lovers",
+        "Ojos al enemigo"
+      ],
+      "plain": "De enemigos a amantes"
+    },
+    {
+      "id": "forbidden-love",
+      "es": "Amor prohibido",
+      "en": "Forbidden love",
+      "gloss": "La relación no puede existir: alguien está casado, son enemigos, hay jerarquía de por medio, hay una promesa. El conflicto viene de las consecuencias.",
+      "aliases": [
+        "Forbidden love",
+        "Amor prohibido",
+        "amor prohibido"
+      ],
+      "plain": "Amor prohibido"
+    },
+    {
+      "id": "forced-proximity",
+      "es": "Forced proximity",
+      "en": "Forced proximity",
+      "gloss": "Comparten espacio sin poder evitarlo: un piso, un escritorio, un viaje, un acuerdo. Cuanto más estrecha la jaula, mejor funciona.",
+      "aliases": [
+        "Forced proximity",
+        "forced proximity",
+        "Cercanía forzada"
+      ],
+      "plain": "Convivir por obligación"
+    },
+    {
+      "id": "grumpy-x-sunshine",
+      "es": "Grumpy x Sunshine",
+      "en": "Grumpy x Sunshine",
+      "gloss": "Alguien de mala leche y alguien imposible de odiar, en la misma historia y a la misma altura. El sunshine desarma al grumpy sin pedir permiso.",
+      "aliases": [
+        "Grumpy x Sunshine",
+        "grumpy x sunshine",
+        "Gruñón y luminoso"
+      ],
+      "plain": "Uno arisco, otro que lo desarma"
+    },
+    {
+      "id": "second-chance",
+      "es": "Second chance",
+      "en": "Second chance",
+      "gloss": "Segunda oportunidad: ya se conocían, ya se enamoraron y ya se rompió. Vuelven con lo que aprendieron y con lo que quedó sin decir.",
+      "aliases": [
+        "Second chance",
+        "Second Chances",
+        "Segundas oportunidades",
+        "segundas oportunidades",
+        "Segunda oportunidad"
+      ],
+      "plain": "Segunda oportunidad"
+    },
+    {
+      "id": "bdsm",
+      "es": "BDSM",
+      "en": "BDSM",
+      "gloss": "Poder, sumisión, consensualidad explícita y negotiated. Conviene mirar los content warnings antes: no todas las autoras treat el D/s con el mismo cuidado.",
+      "aliases": [
+        "BDSM",
+        "bdsm",
+        "Dominación y sumisión",
+        "Bdsm"
+      ],
+      "plain": "Poder y sumisión"
+    },
+    {
+      "id": "boss-employee",
+      "es": "Boss x employee",
+      "en": "Boss/Employee",
+      "gloss": "Hay una relación de poder laboral en medio del romance. Funciona con la tensión de la jerarquía, no por el Workplace romance en sí.",
+      "aliases": [
+        "Boss/Employee",
+        "Boss x Employee",
+        "Office romance",
+        "office romance",
+        "Jefe y empleada",
+        "Workplace romance",
+        "workplace romance"
+      ],
+      "plain": "Jefe y empleada"
+    },
+    {
+      "id": "fake-dating",
+      "es": "Fake dating",
+      "en": "Fake dating",
+      "gloss": "Fingen que son pareja, o que lo fueron, por un motivo práctico. En algún momento deja de fingirse y ahí está el libro entero.",
+      "aliases": [
+        "Fake dating",
+        "fake dating",
+        "Falso noviazgo"
+      ],
+      "plain": "Fingen que son pareja"
+    },
+    {
+      "id": "friends-to-lovers",
+      "es": "Friends to lovers",
+      "en": "Friends to lovers",
+      "gloss": "Empiezan como amigos y el salto de uno al otro es la trama. Cuando alguien confiesa, se relen la historia entera detrás de cada escena anterior.",
+      "aliases": [
+        "Friends to lovers",
+        "Friends with benefits",
+        "friends with benefits",
+        "Amigos a amantes",
+        "Amitad y algo más"
+      ],
+      "plain": "De amigos a amantes"
+    },
+    {
+      "id": "emotional-healing",
+      "es": "Emotional healing",
+      "en": "Emotional healing",
+      "gloss": "El amor es el mecanismo de curación: trauma, duelo, abandono, enfermedad. Si buscas consuelo, esto es exactamente lo que quieres.",
+      "aliases": [
+        "Emotional healing",
+        "emotional healing",
+        "Sanación emocional",
+        "Healing"
+      ],
+      "plain": "Cura heridas"
+    },
+    {
+      "id": "opposites-attract",
+      "es": "Opposites attract",
+      "en": "Opposites attract",
+      "gloss": "Dos personas lo más opuestas posible en personalidad, familia o valores, y a pesar de eso (o por eso) acaba importa más de lo que Tennessee Williams creía.",
+      "aliases": [
+        "Opposites attract",
+        "opposites attract",
+        "Polos opuestos"
+      ],
+      "plain": "Polos opuestos"
+    },
+    {
+      "id": "small-town",
+      "es": "Small town",
+      "en": "Small town",
+      "gloss": "Pueblo pequeño donde todo el mundo se conoce y los secretos duran dos días. Añade presión social a todo lo que pasa.",
+      "aliases": [
+        "Small town",
+        "small town",
+        "Pueblo pequeño",
+        "Pueblo",
+        "Small-town"
+      ],
+      "plain": "Pueblo pequeño"
+    },
+    {
+      "id": "college-romance",
+      "es": "College romance",
+      "en": "College romance",
+      "gloss": "Universidad: hora de entrar en el país, primera vez en serio de vivir fuera. Casi siempre hay un pacto o un acuerdo de por medio.",
+      "aliases": [
+        "College romance",
+        "college romance",
+        "Universitario",
+        "New Adult university"
+      ],
+      "plain": "Universitario"
+    },
+    {
+      "id": "bodyguard",
+      "es": "Bodyguard",
+      "en": "Bodyguard",
+      "gloss": "Alguien cuyo trabajo es proteger a la otra persona, y ese trabajo se convierte en obsesión. Casi siempre hay un secreto que proteger y unadistance de por medio.",
+      "aliases": [
+        "Bodyguard",
+        "bodyguard",
+        "Guardaespaldas"
+      ],
+      "plain": "Guardaespaldas"
+    },
+    {
+      "id": "stepbrothers",
+      "es": "Stepbrothers",
+      "en": "Stepbrother/Step-sister",
+      "gloss": "Romance entre personas sin parentesco de sangre que comparten un progenitor, y por tanto la misma casa. ",
+      "aliases": [
+        "Stepbrothers",
+        "Stepbrother",
+        "Hermanastro",
+        "Hermanastra",
+        "Hermanastros"
+      ],
+      "plain": "Sin ser familia de sangre"
+    },
+    {
+      "id": "self-discovery",
+      "es": "Self-discovery",
+      "en": "Self-discovery",
+      "gloss": "El protagonista entiende quién es a mitad de libro y eso le cuesta el resto de sus relaciones. El amor es el espejo.",
+      "aliases": [
+        "Self-discovery",
+        "self-discovery",
+        "Autoconocimiento"
+      ],
+      "plain": "Se descubre a sí mismo"
+    },
+    {
+      "id": "tension",
+      "es": "Tensión",
+      "en": "Tension",
+      "gloss": "La historia vive de la tensión sexual o emocional sostenida. Cuando se marca este trope, casi siempre el nivel de spicy importa más que el argumento.",
+      "aliases": [
+        "Tension",
+        "Tensión",
+        "High heat",
+        "high heat",
+        "Alto voltaje"
+      ],
+      "plain": "Hay mucha tensión"
+    },
+    {
+      "id": "mafia-romance",
+      "es": "Mafia romance",
+      "en": "Mafia romance",
+      "gloss": "Crimen organizado, poder y violencia como estructura del mundo. Los personajes principales rara vez son detenibles. El poder está de los dos lados.",
+      "aliases": [
+        "Mafia romance",
+        "mafia romance",
+        "Mafia",
+        "Crime"
+      ],
+      "plain": "Crimen organizado"
+    },
+    {
+      "id": "captive",
+      "es": "Captive",
+      "en": "Captive",
+      "gloss": "Uno de los dos tiene al otro sin opción de salida. Secuestro, encierro, matrimonio forzado. Fíjate en los avisos: la línea entre tensión y falta de consentimiento cambia mucho de una autora a otra.",
+      "aliases": [
+        "Captive",
+        "captive",
+        "Secuestro",
+        "Enjaulado"
+      ],
+      "plain": "Uno tiene al otro atrapado"
+    },
+    {
+      "id": "morally-grey",
+      "es": "Morally grey",
+      "en": "Morally grey",
+      "gloss": "El protagonista hace cosas que no deberías aprobar, y el libro te pide que las entiendas igual. Es dark romance visto desde dentro.",
+      "aliases": [
+        "Morally grey",
+        "Morally Gray",
+        "morally grey",
+        "Éticamente ambiguo",
+        "Personaje gris"
+      ],
+      "plain": "Hace cosas que no deberías perdonar"
+    },
+    {
+      "id": "mind-games",
+      "es": "Mind games",
+      "en": "Mind games",
+      "gloss": "Los dos se manipulan a propósito y saben que el otro lo sabe. Gana quien lee mejor al otro, no quien tiene razón.",
+      "aliases": [
+        "Mind games",
+        "mind games",
+        "Juegos mentales",
+        "Juegos de poder"
+      ],
+      "plain": "Juegos de poder"
+    },
+    {
+      "id": "revenge",
+      "es": "Venganza",
+      "en": "Revenge",
+      "gloss": "Alguien vuelve con una cuenta pendiente. La pregunta interesante es si el plan cambia cuando empieza a importarle la otra persona.",
+      "aliases": [
+        "Venganza",
+        "revenge",
+        "Venganza dulce"
+      ],
+      "plain": "Venganza"
+    },
+    {
+      "id": "obsession",
+      "es": "Obsesión",
+      "en": "Obsession",
+      "gloss": "El interés del uno deja de ser sano y el libro no lo disimula. Se lee por la intensidad, no por la Strawberry explica mucho.",
+      "aliases": [
+        "Obsesión",
+        "obsession",
+        "Obsesivo"
+      ],
+      "plain": "Obsesión"
+    },
+    {
+      "id": "addiction",
+      "es": "Adicción",
+      "en": "Addiction",
+      "gloss": "El otro se vuelve una necesidad física, no una decisión. Dark romance casi siempre: por el otro se pierde lo que importa.",
+      "aliases": [
+        "Adicción",
+        "addiction",
+        "Adictivo"
+      ],
+      "plain": "Adicción"
+    },
+    {
+      "id": "marriage-of-convenience",
+      "es": "Matrimonio de conveniencia",
+      "en": "Marriage of convenience",
+      "gloss": "Se casan sin romanticismo, casi siempre por dinero, familia o negocio. La historia es lo que pasa cuando deja de importarles fingir.",
+      "aliases": [
+        "Matrimonio de conveniencia",
+        "marriage of convenience",
+        "Matrimonio arranged",
+        "Matrimonio por conveniencia",
+        "Marriage plot"
+      ],
+      "plain": "Se casan sin amor"
+    },
+    {
+      "id": "billionaire",
+      "es": "Billionaire",
+      "en": "Billionaire",
+      "gloss": "La diferencia de poder es el argumento. Funciona mejor cuando el dinero se trata de forma irreal a propósito y sin hacerme sentir idiota.",
+      "aliases": [
+        "Billionaire",
+        "billionaire",
+        "Millonario"
+      ],
+      "plain": "Hay mucho dinero"
+    },
+    {
+      "id": "witches",
+      "es": "Brujas",
+      "en": "Witches",
+      "gloss": "Magia, brujería y a veces brujas queer. El conflicto de la relación suele ser la herejía: amar a quien tu comunidad prohíbe.",
+      "aliases": [
+        "Witches",
+        "witches",
+        "Brujas",
+        "bruja"
+      ],
+      "plain": "Brujería"
+    },
+    {
+      "id": "forbidden-attraction",
+      "es": "Forbidden attraction",
+      "en": "Forbidden attraction",
+      "gloss": "Variante de amor prohibido donde lo que lo prohíbe es la atracción misma:.Shouldn't, shouldn’t, shouldn’t.",
+      "aliases": [
+        "Forbidden attraction",
+        "forbidden attraction",
+        "Atracción prohibida"
+      ],
+      "plain": "La atracción está prohibida"
+    },
+    {
+      "id": "historical-fantasy",
+      "es": "Historical fantasy",
+      "en": "Historical fantasy",
+      "gloss": "Fantasía con período histórico. Lo sobrenatural vive de las reglas del mundo real de la época, y a veces las cambia.",
+      "aliases": [
+        "Historical fantasy",
+        "historical fantasy",
+        "Fantasía histórica",
+        "Alta fantasía"
+      ],
+      "plain": "Fantasía de época"
+    },
+    {
+      "id": "arranged-marriage",
+      "es": "Matrimonio arreglado",
+      "en": "Arranged marriage",
+      "gloss": "El matrimonio se decide antes que el amor. Se casa el uno con el otro y el resto de la historia es descubrir si funciona. Fíjate en si termina abierto o cerrado.",
+      "aliases": [
+        "Arranged marriage",
+        "arranged marriage",
+        "Matrimonio arreglado",
+        "Matrimonio pactado",
+        "Novato en el matrimonio"
+      ],
+      "plain": "Se casan por acuerdo"
+    },
+    {
+      "id": "norse-mythology",
+      "es": "Mitología nórdica",
+      "en": "Norse mythology",
+      "gloss": "Vanes, jötnar, Odin y clanes inmortales. El amor suele tener un precio político o de clan, que es justo lo que lo hace interesante.",
+      "aliases": [
+        "Norse mythology",
+        "norse mythology",
+        "Mitología nórdica",
+        "Mitología nórdica"
+      ],
+      "plain": "Mitología nórdica"
+    },
+    {
+      "id": "fated-mates",
+      "es": "Fated mates",
+      "en": "Fated mates",
+      "gloss": "El destino los empareja y no hay vuelta atrás. En paranormal es casi una convención, pero cambia por completo según cómo lo trate la autora.",
+      "aliases": [
+        "Fated mates",
+        "fated mates",
+        "Mates",
+        "Parejas destino"
+      ],
+      "plain": "Están destinados"
+    },
+    {
+      "id": "mythological",
+      "es": "Mitológico",
+      "en": "Mythological",
+      "gloss": "La historia reescribe o adapta un mito clásico. Averigua cuál para saber dónde acaba.",
+      "aliases": [
+        "Mythological",
+        "mythological",
+        "Mitología",
+        "Mitologico"
+      ],
+      "plain": "Basado en un mito"
+    },
+    {
+      "id": "urban-fantasy",
+      "es": "Fantasía urbana",
+      "en": "Urban fantasy",
+      "gloss": "Lo sobrenatural en una ciudad actual y reconocible. Se lee por la mezcla de vida cotidiana y magia, no por el sistema de magia en sí.",
+      "aliases": [
+        "Urban fantasy",
+        "urban fantasy",
+        "Fantasía urbana",
+        "Magia urbana"
+      ],
+      "plain": "Magia en la ciudad"
+    },
+    {
+      "id": "fae",
+      "es": "Fae",
+      "en": "Fae",
+      "gloss": "Hadas, duendes y corte feérica con sus propias reglas. Si el protagonista humano se mueve entre ellos, prepárate para política y no para un cuento de hadas.",
+      "aliases": [
+        "Fae",
+        "fae",
+        "Fadas",
+        "Hadas"
+      ],
+      "plain": "Hadas y duendes"
+    },
+    {
+      "id": "bully-to-lovers",
+      "es": "Bully to lovers",
+      "en": "Bully to lovers",
+      "gloss": "Quien hace daño termina queriendo a quien sufre. Agresividad, bullying o alguien con poder. Es un trope lento, y por eso la tensión funciona de otra forma que en enemies to lovers.",
+      "aliases": [
+        "Bully to lovers",
+        "bully to lovers",
+        "Del acoso al amor",
+        "Antihero to lovers"
+      ],
+      "plain": "Del acoso al amor"
+    },
+    {
+      "id": "academy",
+      "es": "Academy",
+      "en": "Academy",
+      "gloss": "Instituto, escuela o estación de entrenamiento. Jerarquía clara, reglas claras y algún tipo de competición: el terreno perfecto para bullies, rivales y tratos.",
+      "aliases": [
+        "Academy",
+        "academy",
+        "Academia",
+        "Instituto"
+      ],
+      "plain": "Instituto o academia"
+    },
+    {
+      "id": "romantic-suspense",
+      "es": "Suspenso romántico",
+      "en": "Romantic suspense",
+      "gloss": "Hay un misterio o peligro resolviéndose al mismo tiempo que el amor. Si el plot de misterio pesa más que el romance, es thriller, no suspense romántico.",
+      "aliases": [
+        "Suspenso romántico",
+        "Romantic suspense",
+        "romantic suspense",
+        "Suspense"
+      ],
+      "plain": "Suspenso romántico"
+    },
+    {
+      "id": "landlord-tenant",
+      "es": "Landlord & tenant",
+      "en": "Landlord & tenant",
+      "gloss": "Uno tiene el contrato y el otro las llaves, así que la cercanía no se puede evitar: el descansillo, la caldera, el ruido de las tres de la mañana. Funciona porque los dos pueden decir que no y los dos están allí igual.",
+      "aliases": [
+        "Landlord & tenant",
+        "landlord and tenant",
+        "Landlord/tenant",
+        "Casero e inquilina",
+        "casero e inquilina",
+        "Propietario e inquilino"
+      ],
+      "plain": "Casero e inquilina"
+    },
+    {
+      "id": "high-heat",
+      "es": "High heat",
+      "en": "High heat",
+      "gloss": "La escena explícita forma parte de la trama y se mantiene durante el libro. No es un episodio suelto ni un trámite antes del final.",
+      "aliases": [
+        "High heat",
+        "high heat",
+        "Alto nivel de spice"
+      ],
+      "plain": "Nivel alto de spice"
+    },
+    {
+      "id": "angst",
+      "es": "Angst",
+      "en": "Angst",
+      "gloss": "Dolor emocional como argumento: personajes destrozados, familia disfuncional, cosas que duelen de verdad. No es lo mismo que dark romance; puede haber sexo explícito y aun así doler más.",
+      "aliases": [
+        "Angst",
+        "angst",
+        "Angsty"
+      ],
+      "plain": "Duele"
+    },
+    {
+      "id": "one-bed-only",
+      "es": "One bed only",
+      "plain": "Una única cama",
+      "en": "One bed only",
+      "gloss": "Comparten habitación, y suele ser el cuarto de hotel que ya no queda libre, el sofá de casa de alguien o un sitio donde dormir que no era el plan. A partir de ahí, la historia tiene que decidir qué hace con esa cercanía.",
+      "aliases": [
+        "One bed only",
+        "one bed only",
+        "Only one bed",
+        "Una única cama",
+        "only one bed",
+        "One Bed"
+      ]
+    },
+    {
+      "id": "sport-romance",
+      "es": "Sport romance",
+      "plain": "Historia de deporte",
+      "en": "Sport romance",
+      "gloss": "El deporte es el motor de la historia, no un detalle: no está de fondo, sino que el club, la carrera o el rival son justo lo que separa a los dos. Baloncesto, hockey, fútbol, atletismo y natación son los más habituales.",
+      "aliases": [
+        "Sport romance",
+        "sport romance",
+        "SportRomance",
+        "Romance deportivo",
+        "Deporte"
+      ]
+    },
+    {
+      "id": "stem-romance",
+      "es": "STEM romance",
+      "plain": "Historia de ciencia",
+      "en": "STEM romance",
+      "gloss": "Al menos una de las dos personas protagonistas trabaja en ciencia: medicina, ingeniería, astrofísica o química. Sirve para algo más que para poner un currículum: la profesión suele ser también el conflicto.",
+      "aliases": [
+        "STEM romance",
+        "STEM",
+        "stem romance",
+        "Romance de ciencia",
+        "Ciencia"
+      ]
+    },
+    {
+      "id": "masked-man",
+      "es": "Masked man",
+      "en": "Masked man",
+      "plain": "El hombre de la máscara",
+      "gloss": "Alguien cuya identidad se esconde y a quien solo se conoce tapado. Puede ser un creador de contenido con millones de seguidores a quien nadie ha visto la cara, o alguien que se disfraza para poder acercarse sin ser reconocido.",
+      "aliases": [
+        "Masked man",
+        "masked man",
+        "Hombre de la máscara",
+        "hombre de la máscara",
+        "Enmascarado",
+        "El enmascarado"
+      ]
+    },
+    {
+      "id": "stalker",
+      "es": "Stalker",
+      "en": "Stalker",
+      "plain": "Te sigue y no para",
+      "gloss": "La otra persona no se esconde: vigila, busca, aparece donde no debería estar. No es un amor desordenado ni uno que se confunde: es una persona que ha decidido que la otra es suya y actúa en consecuencia.",
+      "aliases": [
+        "Stalker",
+        "stalker",
+        "Stalking",
+        "stalker romance",
+        "Obsesión y seguimiento",
+        "Te sigue"
+      ]
+    },
+    {
+      "id": "voyeurism",
+      "es": "Voyeurism",
+      "en": "Voyeurism",
+      "plain": "Te mira sin que lo sepas",
+      "gloss": "Alguien observa a la otra persona sin permiso, a escondidas, y esa mirada es lo que dispara la historia. Suele ir con sitios donde mirar es el deporte: clubes, ventanas, redes.",
+      "aliases": [
+        "Voyeurism",
+        "voyeurism",
+        "Voyeurismo",
+        "voyeurismo"
+      ]
+    },
+    {
+      "id": "found-family",
+      "es": "Found family",
+      "en": "Found family",
+      "plain": "Familia elegida",
+      "gloss": "Personas que no se eligieron al nacer pero que se han vuelto familia y se protegen como tal. Aparece en historias de crimen, de guerra o de gente que no tenía a nadie.",
+      "aliases": [
+        "Found family",
+        "found family",
+        "Familia elegida",
+        "familia elegida",
+        "Familia encontrada"
+      ]
+    },
+    {
+      "id": "open-relationship",
+      "es": "Open relationship",
+      "en": "Open relationship",
+      "plain": "Relación abierta",
+      "gloss": "Una pareja que decide no ser la única. La pregunta de la historia no es si son infieles, sino si los acuerdos que pusieron aguantan: los celos, las inseguridades, lo que se cuenta y lo que no.",
+      "aliases": [
+        "Open relationship",
+        "open relationship",
+        "Relación abierta",
+        "relación abierta",
+        "Relaciones abiertas",
+        "Poliamoría",
+        "No monogamia"
+      ]
+    },
+    {
+      "id": "threesome",
+      "es": "Threesome",
+      "en": "Threesome",
+      "plain": "Amor a tres",
+      "gloss": "Una relación donde el deseo no se queda en dos. Puede ser el eje de la historia o solo una de sus partes.",
+      "aliases": [
+        "Threesome",
+        "threesome",
+        "Trío",
+        "trio",
+        "Amor a tres"
+      ]
+    }
+  ],
+  "cw": [
+    {
+      "id": "violencia-domestica",
+      "es": "Violencia doméstica",
+      "note": "Incluye amenazas, control y aislamiento."
+    },
+    {
+      "id": "abuso-emocional",
+      "es": "Abuso emocional",
+      "note": "Aislamiento, manipulación, humillación."
+    },
+    {
+      "id": "violencia-sexual",
+      "es": "Violencia sexual",
+      "note": "Puede ser explícita. Hay autoras que lo tratan como tal y autoras que no."
+    },
+    {
+      "id": "duelo",
+      "es": "Duelo",
+      "note": "Muerte de alguien cercano a los protagonistas."
+    },
+    {
+      "id": "enfermedad",
+      "es": "Enfermedad",
+      "note": "Enfermedad grave o terminal en la trama."
+    },
+    {
+      "id": "abuso-infantil",
+      "es": "Abuso infantil",
+      "note": "Maltrato a menores. Presente en varios parental-fic."
+    },
+    {
+      "id": "adiccion",
+      "es": "Adicción",
+      "note": "Consumo problemático en la trama."
+    },
+    {
+      "id": "crimen-organizado",
+      "es": "Crimen organizado",
+      "note": "Tráfico, armas, violencia de banda."
+    },
+    {
+      "id": "muerte",
+      "es": "Muerte de un personaje principal",
+      "note": "No es lo mismo que duelo: aquí cae alguien que sostiene la historia."
+    },
+    {
+      "id": "relacion-incestuosa",
+      "es": "Relación incestuosa entre adultos",
+      "note": "Aparece en varios parental-fic y en el trope de stepbrothers. Conviene revisarla."
+    },
+    {
+      "id": "acoso-escolar",
+      "es": "Acoso escolar",
+      "note": "Acoso, burlas y saneamiento emocional: no se curan solos. Aparece en casi todos los romances de instituto."
+    },
+    {
+      "id": "violencia-mafia",
+      "es": "Violencia de la mafia",
+      "note": "Armas, amenazas y violencia extrema. Constante en el género."
+    },
+    {
+      "id": "crimen",
+      "es": "Crimen",
+      "note": "Crímenes como trama: secuestros, investigaciones, Interpol."
+    },
+    {
+      "id": "traicion",
+      "es": "Traición",
+      "note": "Personajes que traicionan a la pareja o a la familia."
+    },
+    {
+      "id": "persecucion",
+      "es": "Persecución y acoso",
+      "note": "Seguir a alguien, vigilarle, aparecer donde no debería. También amenazas y mensajes que no cesan."
+    },
+    {
+      "id": "control-coercitivo",
+      "es": "Control coercitivo",
+      "note": "Chantaje, manipulación, aislamiento, o usar el dinero o el poder para que alguien se quede. No es una discusión: es una manera de que la otra persona no pueda marcharse."
+    }
+  ],
+  "hea": [
+    {
+      "id": "HEA",
+      "es": "HEA",
+      "gloss": "Termina con el final feliz clásico. Los dos bien y el futuro resuelto.",
+      "plain": "Final feliz"
+    },
+    {
+      "id": "HFN",
+      "es": "HFN",
+      "gloss": "No es un final triste: la historia sigue y acaban juntos, pero no hay boda ni hijos. El nombre viene de «happily, not after».",
+      "plain": "Termina bien"
+    },
+    {
+      "id": "OPEN",
+      "es": "Abierto",
+      "gloss": "La trama resuelve, pero deja puerta abierta a lo que pase después.",
+      "plain": "Final abierto"
+    },
+    {
+      "id": "UNKNOWN",
+      "es": "Por confirmar",
+      "gloss": "Todavía nadie de la comunidad lo ha verificado. Si lo sabes, tú puedes.",
+      "plain": "Por confirmar"
+    }
+  ],
+  "door": [
+    {
+      "id": "closed-door",
+      "es": "A puerta cerrada",
+      "gloss": "Los encuentros existen pero no se describen. El 5/5 a puerta cerrada no es el 2/5 en página.",
+      "plain": "No hay escenas"
+    },
+    {
+      "id": "fade-to-black",
+      "es": "Fade to black",
+      "gloss": "Empieza y la escena se corta justo antes. Es el punto medio.",
+      "plain": "Empieza pero no se describe"
+    },
+    {
+      "id": "on-the-page",
+      "es": "En página",
+      "gloss": "Se describe explícitamente. El nivel de spicy solo significa algo con este dato.",
+      "plain": "Se describe"
+    },
+    {
+      "id": "UNKNOWN",
+      "es": "Por confirmar",
+      "gloss": "Nadie ha aclarado si hay escena o cómo se cierra.",
+      "plain": "Por confirmar"
+    }
+  ]
+}

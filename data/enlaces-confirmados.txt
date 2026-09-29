@@ -1,0 +1,50 @@
+// ============================================================================
+//  Enlaces de Amazon que alguien ha mirado y son buenos
+// ============================================================================
+//
+//  Una línea por enlace, con este formato:
+//
+//      Título del libro | ASIN | cómo se ha comprobado
+//
+//  Qué hace esto: tools/comprobar-enlaces.mjs da por buenos los ASIN que estén
+//  aquí, sin volver a mirar nada. Si no estuvieran aquí, cada vez que pasara
+//  el fichero del modelo de lenguaje habría que mirar quince portadas otra vez.
+//
+//  Por qué hace falta: un ASIN se puede comprobar que existe, pero no se puede
+//  saber de quién es con ninguna consulta. Open Library tiene identificadores
+//  de Amazon en 2 libros de 114. Nuestra portada vino de Google Books o de la
+//  web de la autora, no del servidor de Amazon, así que los hashes no se
+//  comparan. Y la proporción de la imagen no sirve: entre fuentes distintas un
+//  6% de diferencia es normal en el mismo libro.
+//
+//  O sea que hay que mirar. Y este fichero es el rastro de que se ha mirado.
+//
+//  ---------------------------------------------------------------------
+//  Los de abajo se miraron uno a uno el 25 de septiembre de 2026, leyendo el
+//  título y la autora de la portada que devuelve Amazon. Los quince que
+//  existían eran el libro correcto. Ninguno estaba cambiado.
+//
+//  Un dato del paso: el modelo de lenguaje se inventó los 19 identificadores
+//  que traía en un campo aparte, y 5 de los que iban en la dirección. Los
+//  inventados eran los cinco del Clan Z de Jess GR. En cambio, cuando el
+//  identificador de la dirección sí existía, el libro era el bueno. El fallo
+//  es de formato, no de criterio.
+// ============================================================================
+
+Cláusula de Convivencia | B0HFP5PDXC | portada leída: Cláusula de Convivencia, Tania Algarra
+Cimientos del Deseo | B0HGC4WXXK | portada leída: Cimientos del Deseo, Tania Algarra
+Pídeme lo que quieras | B009Z27VMY | portada leída: Pídeme lo que quieras, Megan Maxwell
+Un cuento perfecto | B081T3YS2S | portada leída: Un cuento perfecto, Elísabet Benavent
+El día que dejó de nevar en Alaska | B0765ZX4TJ | portada leída: El día que dejó de nevar en Alaska, Alice Kellen
+Antes de diciembre | B09HN8VXR3 | portada leída: Antes de diciembre, Joana Marcus
+Culpa tuya | B071FRWVP3 | portada leída: Culpa tuya, Mercedes Ron
+Culpa nuestra | B0784YCYH2 | portada leída: Culpa nuestra, Mercedes Ron
+Culpa vuestra | B0GQL2ZVZL | portada leída: Culpa vuestra, Mercedes Ron
+Marfil | B07PRF7J9Q | portada leída: Enfrentados Marfil, Mercedes Ron
+Zodiac Academy 1: El despertar | 8408324292 | portada leída: Zodiac Academy 1, Caroline Peckham y Susanne Valenti
+El libro de Jade | 8493817007 | portada leída: El libro de Jade, Leïla Valenti
+El Cuento del Cazador | B0DM6XTT2W | portada leída: El Cuento del Cazador y la Presa, Noa Xireau
+Hasta que nos quedemos sin estrellas | 8408252968 | portada leída: Hasta que nos quedemos sin estrellas, Inma Rubiales
+El mapa de los anhelos | 8408268155 | portada leída: El mapa de los anhelos, Alice Kellen
+El tiempo que tuvimos | 841935743X | portada leída: El tiempo que tuvimos, Cherry Chic
+El cuento de la Presa | 1097471098 | portada leída: El Cuento del Cazador y la Presa, Noa Xireau

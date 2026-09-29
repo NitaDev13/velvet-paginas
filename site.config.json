@@ -1,0 +1,72 @@
+{
+ "siteName": "Velvet Páginas",
+ "tagline": "Tu próxima historia, ya filtrada",
+ "siteUrl": "https://velvetpaginas.pages.dev",
+ "hosting": {
+  "host": "velvetpaginas.pages.dev",
+  "note": "Subdominio gratuito de Cloudflare Pages. OJO: una vez creado el proyecto, este subdominio NO se puede cambiar; habria que borrar el proyecto y crear otro. Si algun dia se compra un dominio propio, se cambian las dos lineas de aqui y el validador lo comprueba."
+ },
+ "locale": "es_ES",
+ "lang": "es",
+ "themeColor": "#100c12",
+ "backgroundColor": "#100c12",
+ "description": "Busca tu próxima lectura de romance, spicy o romantasy por nivel de spicy, trope, cómo acaba y lo que te apetece hoy. Tu estantería, tus notas y tus tags, en el navegador o en el móvil.",
+ "shortDescription": "Catálogo de novela romántica y erótica con filtros de spicy, tropes, HEA/HFN, género y tipos de final.",
+ "author": "Tania Algarra",
+ "credit": "Velvet Páginas es un proyecto de la programadora y autora Tania Algarra.",
+ "keywords": [
+  "romance erótico en español",
+  "libros spicy en español",
+  "libros de romance para leer en español",
+  "romantasy en español",
+  "libros enemies to lovers en español",
+  "libros slow burn en español",
+  "dark romance en español",
+  "catálogo de libros de romance",
+  "qué leer según tu mood",
+  "HEA HFN libros"
+ ],
+ "nav": [
+  {
+   "label": "Descubrir",
+   "href": "/#catalogo"
+  },
+  {
+   "label": "Mi estantería",
+   "href": "/#estanteria"
+  },
+  {
+   "label": "Autoras",
+   "href": "/autoras/"
+  },
+  {
+   "label": "Glosario",
+   "href": "/glosario/"
+  }
+ ],
+ "newsletter": {
+  "enabled": false,
+  "provider": "buttondown",
+  "action": "",
+  "note": "Poner la URL de suscripción de Buttondown y activar el bloque en el build."
+ },
+ "affiliate": {
+  "enabled": true,
+  "tag": "taniaalgarra-21",
+  "note": "Programa de Afiliados de Amazon. El identificador va en la URL que te da el panel, algo comoXXXXXXXXXX. Con 'enabled' en false el bloque no se pinta en ninguna ficha, así que se puede dejar preparado sin que haya enlaces a Amazon ni a la nada."
+ },
+ "supabase": {
+  "enabled": true,
+  "url": "https://nemdvgpzolqihhnblwpl.supabase.co",
+  "anonKey": "sb_publishable_tgyC83iONu7r4wFWOywDsQ_Y6mYuDEJ",
+  "adminEmail": "taniaalgcuenc@gmail.com",
+  "note": "Clave pública, pensada para ir en el navegador. La seguridad la ponen las políticas de RLS, que están en el esquema de la base de datos. Nunca pegar aquí una clave que empiece por sb_secret_."
+ },
+ "amazonTag": "",
+ "minBooksForIndex": 3,
+ "consensus": {
+  "nivel": { "votos": 4 },
+  "puerta": { "votos": 4, "porcentaje": 0.5 },
+  "final": { "votos": 5, "porcentaje": 0.75 }
+ }
+}

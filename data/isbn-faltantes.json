@@ -1,0 +1,22 @@
+{
+  "_nota": "ISBN que se han encontrado en librerias, con la editorial y la fecha que dan. Todos ellos aparecen en mas de una fuente o en una ficha con datos completos. El ISBN-13 permite luego calcular el ISBN-10, que es lo que Amazon acepta en la direccion de producto, y que se comprueba antes de usarse.",
+
+  "books": [
+    { "id": "zarco", "isbn13": "9791259575777", "publisher": "Magazzini Salani", "year": 2025, "pages": 320,
+      "_edicion": "Edicion definitiva en castellano, de la que hablo la editorial. La que teniamos antes era la autopublicada." },
+    { "id": "lagos", "isbn13": "9791259575784", "publisher": "Magazzini Salani", "year": 2025, "pages": 352,
+      "_edicion": "Edicion definitiva en castellano." },
+    { "id": "alex", "isbn13": "9791259575791", "publisher": "Magazzini Salani", "year": 2025, "pages": 464,
+      "_edicion": "Edicion definitiva en castellano." },
+    { "id": "oscar", "isbn13": "9791259577634", "publisher": "Magazzini Salani", "year": 2026, "pages": 448,
+      "_edicion": "Edicion definitiva en castellano." },
+    { "id": "beni", "isbn13": "9791259577764", "publisher": "Magazzini Salani", "year": 2026, "pages": 614,
+      "_edicion": "Edicion definitiva en castellano. Tambien existe una autopublicada con otro ISBN, que se deja sin anotar." },
+    { "id": "naturaleza-de-escorpion", "isbn13": "9798297854970", "publisher": "Ediciones Deja Vu", "year": 2025, "pages": null,
+      "_edicion": "La editorial la fecha el 1 de septiembre de 2025." },
+    { "id": "riete-de-las-bodas", "isbn13": "9788467082647", "publisher": "Espasa", "year": 2026, "pages": null,
+      "_edicion": "El paginado no se anota: una fuente dice 544 y otra 624, y no hay manera de saber cual es el bueno." },
+    { "id": "una-nina-buena", "isbn13": "9788491296904", "publisher": "Suma", "year": 2026, "pages": 584,
+      "_edicion": "Ultimo libro de Elísabet Benavent en esta fecha." }
+  ]
+}

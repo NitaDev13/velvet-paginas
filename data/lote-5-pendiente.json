@@ -1,0 +1,427 @@
+{
+  "_nota": "Trece libros que pidio la autora el 25 de septiembre de 2026, con lo que se pudo verificar de cada uno. Se mezcla con data/books.json mediante tools/lote-5.mjs, que no contiene ni una palabra de prosa: asi el texto no depende de pasar por la consola. Ninguna sinopsis esta redactada por mi: todas son el texto de la editorial, de la libreria o de la propia autora. Los ISBN entran sin verificar y se comprueban despues con npm run verificar-isbn, que ya ha encontrado siete que no eran del libro que decian.",
+
+  "authors": [
+    {
+      "id": "navessa-allen",
+      "name": "Navessa Allen",
+      "bio": null,
+      "links": [],
+      "verifiedAt": "2026-09-25"
+    },
+    {
+      "id": "leigh-rivers",
+      "name": "Leigh Rivers",
+      "bio": "Científica biomédica escocesa que escribe con personajes moralmente grises y historias que son una montaña rusa emocional para quienes las leen.",
+      "links": [],
+      "verifiedAt": "2026-09-25"
+    },
+    {
+      "id": "carol-branca",
+      "name": "Carol Branca",
+      "bio": null,
+      "links": [],
+      "verifiedAt": "2026-09-25",
+      "_nota": "En Amazon figura como Carol Branca Pombo. La saga lleva por nombre en inglés Vibrating Love, pero los cuatro libros tienen título en castellano. A la espera de su web."
+    },
+    {
+      "id": "anny-peterson",
+      "name": "Anny Peterson",
+      "bio": null,
+      "links": [],
+      "verifiedAt": "2026-09-25"
+    },
+    {
+      "id": "rachel-rp",
+      "name": "Rachel RP",
+      "bio": null,
+      "links": [],
+      "verifiedAt": "2026-09-25"
+    },
+    {
+      "id": "noelia-frutos",
+      "name": "Noelia Frutos",
+      "bio": null,
+      "links": [],
+      "verifiedAt": "2026-09-25"
+    }
+  ],
+
+  "books": [
+    {
+      "id": "a-oscuras",
+      "title": "A oscuras",
+      "author": "navessa-allen",
+      "coAuthors": [],
+      "status": "published",
+      "series": { "name": "Adéntrate en la oscuridad", "order": 1 },
+      "publication": { "year": 2025, "publisher": "Ediciones B", "isbn13": "9788466680516", "pages": 544 },
+      "genres": ["dark-romance", "romance-contemporaneo", "new-adult", "spicy"],
+      "tropes": ["masked-man", "stalker", "obsession", "high-heat"],
+      "hea": "UNKNOWN",
+      "cw": ["persecucion"],
+      "spice": { "level": 5, "of": 5, "door": "UNKNOWN", "source": "catalog", "votes": 0, "mean": null, "conflict": false },
+      "_spiceNota": "La propia editorial lo vende como una dosis epica de spice y lo llama la comedia romantica oscura con la que medio BookTok sueña. Es una declaracion de la editorial, no una votacion de lectoras, y por eso lleva source catalog y spice en verify.",
+      "synopsis": "TU PRÓXIMA OBSESIÓN ES UN HOMBRE ENMASCARADO CON UN SENTIDO DEL HUMOR TAN OSCURO COMO LOS PLANES QUE TIENE PARA TI.\n\nLa enfermera Alyssa Cappellucci no necesita más fetiches. De hecho, con su favorito le basta: no hay nada como los hombres enmascarados a los que sigue en internet. Y, aunque a menudo fantasea con encontrarse a uno esperándola en su dormitorio, jamás se habría imaginado que bastaría un mensaje para hacerlo realidad.\n\nJoshua Hammond se ha pasado la vida escondiéndose, pero su identidad en redes es otra cosa: allí se pone una máscara y publica vídeos para sus millones de fans. Sin embargo, una seguidora en particular le ha llamado la atención: Aly.\n\nAly y Josh se dedican a explorar sus anhelos más ocultos mientras una amenaza inesperada se cierne sobre ellos... Y, a medida que la tensión aumenta, Josh deberá preguntarse si está dispuesto a salir a la luz por la única mujer a la que le obsesiona la oscuridad tanto como a él.",
+      "protagonists": [
+        "Alyssa Cappellucci: enfermera que sigue a hombres enmascarados por internet y ve como uno de ellos deja de ser fiction.",
+        "Joshua Hammond: se ha pasado la vida escondido; en redes es una máscara y millones de seguidores."
+      ],
+      "setting": [],
+      "themes": ["obsesión", "identidad oculta", "redes sociales"],
+      "buy": [],
+      "sources": [
+        { "field": "sinopsis oficial", "type": "web", "url": "https://www.casadellibro.com/libro-a-oscuras-adentrate-en-la-oscuridad-1/9788466680516/16562013" },
+        { "field": "sinopsis oficial", "type": "web", "url": "https://books.apple.com/es/book/a-oscuras-ad%C3%A9ntrate-en-la-oscuridad-1/id6740039053" }
+      ],
+      "_nota": "La sinopsis oficial viene en mayusculas y es el texto de la casa. Las paginas no coinciden: la edition impresa dice 544 y la digital 480. Se ha dejado 544, que es lo que confirman dos fuentes, y pages queda en verify.",
+      "verify": ["spice", "door", "hea", "pages", "cover"]
+    },
+
+    {
+      "id": "de-rodillas",
+      "title": "De rodillas",
+      "author": "navessa-allen",
+      "coAuthors": [],
+      "status": "published",
+      "series": { "name": "Adéntrate en la oscuridad", "order": 2 },
+      "publication": { "year": 2025, "publisher": "Ediciones B", "isbn13": "9788466681377", "pages": 368 },
+      "genres": ["dark-romance", "romance-contemporaneo", "new-adult", "spicy"],
+      "tropes": ["voyeurism", "forbidden-attraction", "enemies-to-lovers", "high-heat"],
+      "hea": "UNKNOWN",
+      "cw": ["persecucion"],
+      "spice": { "level": 5, "of": 5, "door": "UNKNOWN", "source": "catalog", "votes": 0, "mean": null, "conflict": false },
+      "_spiceNota": "La editorial la presenta como una historia todavia mas picante y adictiva que la anterior. Fuente de la editorial, no votos de lectoras.",
+      "synopsis": "Después del éxito de A oscuras, la comedia romántica que ha conquistado a miles de lectores, Navessa Allen regresa con una historia todavía más picante y adictiva entre un misterioso motivação y la mujer que lo pondrá de rodillas.\n\nNico Junior Trocci sabe perfectamente que Lauren Marchetti es terreno prohibido. A los hombres como él no se les permite estar con mujeres así, y por eso se alejó de ella durante el instituto y ha mantenido las distancias desde entonces.\n\nSin embargo, cuando encuentra a Lauren en internet, descubre que la chica tímida y estudiosa que él recordaba ya no existe: se ha convertido en una mujer preciosa con una plataforma llena de imágenes provocativas y una misteriosa conexión con un club nocturno.\n\nLauren está intrigada por el misterioso desconocido con el que habla a través de sus redes, pero conforme los mensajes que intercambian pasan de divertidos a algo más profundo, comienza a preocuparse de sentir algo muy real por ese hombre… Y, cuando lo que sienten Junior y Lauren llegue al punto de ebullición, ¿quién pondrá de rodillas a quién?",
+      "protagonists": [
+        "Nico Junior Trocci: un hombre del que se dice que vive en un mundo de violencia y depravación.",
+        "Lauren Marchetti: la chica tímida del instituto, ahora con una plataforma llena de imágenes provocativas y un vínculo con un club nocturno."
+      ],
+      "setting": [],
+      "themes": ["mirar a escondidas", "clubs", "reencuentro"],
+      "buy": [],
+      "sources": [
+        { "field": "sinopsis oficial", "type": "web", "url": "https://www.penguinlibros.com/es/11463-b-de-bolsillo" },
+        { "field": "sinopsis oficial", "type": "web", "url": "https://whynotmagazine.es/2025/10/09/de-rodillas-navessa-allen-nuevo-fenomeno-romance-oscuro/" }
+      ],
+      "verify": ["spice", "door", "hea", "synopsis", "protagonists", "cover"]
+    },
+
+    {
+      "id": "con-todo",
+      "title": "Con todo",
+      "author": "navessa-allen",
+      "coAuthors": [],
+      "status": "published",
+      "series": { "name": "Adéntrate en la oscuridad", "order": 3 },
+      "publication": { "year": 2026, "publisher": "Ediciones B", "isbn13": "9788466679091", "pages": 432 },
+      "genres": ["dark-romance", "romance-contemporaneo", "new-adult", "spicy"],
+      "tropes": ["enemies-to-lovers", "fake-dating", "revenge", "morally-grey", "high-heat"],
+      "hea": "UNKNOWN",
+      "cw": ["control-coercitivo"],
+      "spice": { "level": 5, "of": 5, "door": "UNKNOWN", "source": "catalog", "votes": 0, "mean": null, "conflict": false },
+      "_spiceNota": "La ficha del editor describe scorchingly hot brat play y avisa de que hay temas y escenas que pueden ser disturbing. Fuente de la editorial.",
+      "synopsis": "Después del éxito de A oscuras, la dark romcom que ha triunfado dentro y fuera de nuestro país, y de De rodillas, el segundo título de la serie, llega la tercera entrega de la serie Adéntrate en la Oscuridad.\n\nSI VAS A INTENTAR PONER EN SU SITIO A TYLER NEUMANN…, MÁS TE VALE IR CON TODO.\n\nTyler Neumann lleva años buscando a su padre, y no porque tenga ganas de conocerlo: lo que quiere es destruirlo. Para lograrlo, manipulará a quien haga falta, y eso incluye a Stella McCormick, la encarnación de todo aquello que Tyler detesta.\n\nStella no cree en el amor a primera vista, pero el odio instantáneo es otra cosa. Desde el momento en que Tyler pone un pie en su estudio de tatuajes, lo cala como el demonio que es. Y cuando este la obliga a fingir que es su novia para darle acceso a su familia, Stella comprende enseguida qué motivaciones se esconden bajo esa fachada perfecta.\n\nSin embargo, el amor y el odio son dos caras de la misma moneda, y la joven no tarda en preguntarse qué es peor: que el hombre que está empeñado en destruirla la chantajee o que parezcan incapaces de mantenerse alejados el uno del otro.",
+      "protagonists": [
+        "Tyler Neumann: lleva años buscando a su padre para destruirlo, no para conocerlo.",
+        "Stella McCormick: todo lo que Tyler detesta, hecha persona; lleva un estudio de tatuajes."
+      ],
+      "setting": [],
+      "themes": ["venganza", "chantaje", "odio que se parece al cariño"],
+      "buy": [],
+      "sources": [
+        { "field": "sinopsis oficial", "type": "web", "url": "https://www.penguinrandomhouse.com/books/838944/con-todo--game-on-by-navessa-allen/" }
+      ],
+      "verify": ["spice", "door", "hea", "pages", "cover"]
+    },
+
+    {
+      "id": "obsesion-psicopata",
+      "title": "Obsesión psicópata",
+      "author": "leigh-rivers",
+      "coAuthors": [],
+      "status": "published",
+      "series": { "name": "Al Filo de la Oscuridad", "order": 0 },
+      "publication": { "year": 2026, "publisher": "Sombras", "isbn13": "9788415955436", "pages": 384 },
+      "genres": ["dark-romance", "romance-contemporaneo"],
+      "tropes": ["obsession", "mind-games", "morally-grey"],
+      "hea": "UNKNOWN",
+      "cw": ["persecucion", "control-coercitivo"],
+      "spice": { "level": null, "of": 5, "door": "UNKNOWN", "source": "unknown", "votes": 0, "mean": null, "conflict": false },
+      "_spiceNota": "No hay ninguna declaracion de nivel, ni de la editorial ni de las tiendas. Se queda vacio a proposito: lo votan las lectoras.",
+      "synopsis": "El amor es peligroso. La confianza es una debilidad. La obsesión es un juego tóxico.\n\nTobias Mitchell, dulce y amable, tranquilo y sereno, nervioso e inocente, era la muerte oculta bajo la forma de un hombre atractivo. Pero, en vez de huir, se enamoró de él.\n\nAria Miller trabaja como científica investigando enfermedades genéticas raras cuando su mundo se desmorona y choca con Tobias. Le contrata como su ayudante, y él se obsesiona con ella de formas que no es capaz de comprender.\n\nLa realidad se impone, y Aria se ve obligada a marcharse del país. Entonces, Tobias tiene que hacer frente a la idea de perder a quien deseaba. Se le cae la máscara y, por primera vez, se muestra tal y como es ante ella.\n\nAria es suya, y hará lo que sea para asegurarse de que nada lo cambie.",
+      "protagonists": [
+        "Aria Miller: científica que investiga enfermedades genéticas raras y contrata a Tobias de ayudante.",
+        "Tobias Mitchell: dulce y aparentemente inocente hasta que se le cae la máscara."
+      ],
+      "setting": [],
+      "themes": ["obsesión", "investigación", "amor peligroso"],
+      "buy": [
+        { "label": "Ver en Amazon", "url": "https://www.amazon.es/Obsesi%C3%B3n-psic%C3%B3pata-ROMANCE-Leigh-Rivers/dp/841595543X" }
+      ],
+      "sources": [
+        { "field": "sinopsis oficial", "type": "web", "url": "https://www.edicionesurano.com/obsesion-psicopata" },
+        { "field": "sinopsis oficial", "type": "web", "url": "https://www.leosombras.com/obsesion-psicopata" }
+      ],
+      "_nota": "El numero de saga es 0, no 1: la editorial lo imprime asi, porque ocurre antes de la trilogia. Es un dato de la casa y se respeta.",
+      "verify": ["spice", "door", "hea", "cover"]
+    },
+
+    {
+      "id": "lupara-bianca",
+      "title": "Lupara Bianca",
+      "author": "jess-gr",
+      "coAuthors": [],
+      "status": "published",
+      "series": { "name": "Serie Infinita", "order": 1 },
+      "publication": { "year": 2026, "publisher": "Montena", "isbn13": "9791387809393", "pages": 600 },
+      "genres": ["romance-erotico", "dark-romance", "romance-contemporaneo"],
+      "tropes": ["mafia-romance", "arranged-marriage", "marriage-of-convenience", "second-chance", "forbidden-love"],
+      "hea": "UNKNOWN",
+      "cw": ["traicion", "violencia-mafia"],
+      "spice": { "level": null, "of": 5, "door": "UNKNOWN", "source": "unknown", "votes": 0, "mean": null, "conflict": false },
+      "synopsis": "Un pacto roto. Un matrimonio forzado. Un amor condenado.\n\nEn la mafia, el poder se hereda y la traición nunca se olvida.\n\nBianca Rossetti y Luca De Santis fueron prometidos para unir a sus familias, hasta que una traición rompió el pacto y los separó.\n\nAños después, Bianca está a punto de casarse con otro hombre… pero Luca regresa decidido a reclamar lo que le pertenece.\n\nUn matrimonio forzado, una alianza teñida de sangre y un amor que podría destruirlos a ambos.",
+      "protagonists": [
+        "Bianca Rossetti: estava prometida a Luca; el pacto se rompió y ahora se casa con otro.",
+        "Luca De Santis: vuelve para reclamar lo que le pertenece."
+      ],
+      "setting": [],
+      "themes": ["mafia", "pacto de familias", "traición", "segunda oportunidad"],
+      "buy": [
+        { "label": "Ver en Amazon", "url": "https://www.amazon.es/dp/B0FHTPPTS3" }
+      ],
+      "sources": [
+        { "field": "sinopsis oficial", "type": "web", "url": "https://www.penguinlibros.com/es/novela-romantica/620398-libro-lupara-bianca-9791387809393" },
+        { "field": "sinopsis oficial", "type": "web", "url": "https://www.casadellibro.com/audiolibro-lupara-bianca-audiolibro/9791387924928/18596916" }
+      ],
+      "_nota": "El enlace de Amazon es provisional: se ha construido con el ASIN de la edicion de Preventa de Montena y Amazon esta en 503 para las peticiones automaticas. Hay que confirmarlo a mano.",
+      "verify": ["amazon", "spice", "door", "hea", "cover", "series"]
+    },
+
+    {
+      "id": "ayer-arpias",
+      "title": "Ayer",
+      "author": "jess-gr",
+      "coAuthors": ["anny-peterson", "noelia-frutos", "rachel-rp"],
+      "status": "published",
+      "series": { "name": "Arpías", "order": 1 },
+      "publication": { "year": 2026, "publisher": null, "isbn13": null, "pages": 327 },
+      "genres": ["romantic-suspense", "romance-contemporaneo", "spicy"],
+      "tropes": ["found-family", "morally-grey", "revenge"],
+      "hea": "UNKNOWN",
+      "cw": ["crimen", "muerte"],
+      "spice": { "level": null, "of": 5, "door": "UNKNOWN", "source": "unknown", "votes": 0, "mean": null, "conflict": false },
+      "synopsis": "El AYER jamás se olvida. HOY no podrás esconderte. El MAÑANA es inevitable. NUNCA fue una opción.\n\nAYER es el primer libro de ARPÍAS, una saga de romance, acción e intriga protagonizada por cuatro asesinas profesionales que descubrirán que el amor puede ser mucho más peligroso que cualquier misión.\n\nMe llamo Dayanne. Soy asesina profesional. Y el siguiente nombre de mi lista es el único hombre al que nunca conseguí olvidar… mi ex.",
+      "protagonists": [
+        "Dayanne: asesina profesional; el siguiente nombre de su lista es su ex.",
+        "Jesse: compañero de trabajo y mano derecha de la jefa, Ágatha Walsh."
+      ],
+      "setting": [],
+      "themes": ["familia elegida", "asesinato", "venganza"],
+      "buy": [],
+      "sources": [
+        { "field": "sinopsis oficial", "type": "web", "url": "https://biblioepublibre.com/ayer-arpias-01-jess-gr-anny-peterson-rachel-rp-noelia-frutos/" }
+      ],
+      "_nota": "Es el primer libro de ARPÍAS, una saga de cuatro escrita por cuatro autoras a cuatro manos. Por eso lleva coAuthors. Autopublicado, asi que no hay ISBN: no es que no exista, es que Amazon no lo asigna. La sinopsis es la frase de apertura del libro mas el texto de la propia saga, no un resumen.",
+      "verify": ["synopsis", "spice", "door", "hea", "cw", "cover", "amazon"]
+    },
+
+    {
+      "id": "hoy-arpias",
+      "title": "Hoy",
+      "author": "jess-gr",
+      "coAuthors": ["anny-peterson", "noelia-frutos", "rachel-rp"],
+      "status": "published",
+      "series": { "name": "Arpías", "order": 2 },
+      "publication": { "year": 2026, "publisher": null, "isbn13": null, "pages": 365 },
+      "genres": ["romantic-suspense", "romance-contemporaneo", "spicy"],
+      "tropes": ["found-family", "forbidden-attraction", "tension"],
+      "hea": "UNKNOWN",
+      "cw": ["crimen", "muerte"],
+      "spice": { "level": null, "of": 5, "door": "UNKNOWN", "source": "unknown", "votes": 0, "mean": null, "conflict": false },
+      "synopsis": "El AYER jamás se olvida. HOY no podrás esconderte. El MAÑANA es inevitable. NUNCA fue una opción.\n\nHOY es el segundo libro de ARPÍAS, una saga de romance, acción e intriga protagonizada por cuatro asesinas profesionales que descubrirán que el amor puede ser mucho más peligroso que cualquier misión.\n\nMe llamo Naomi. Soy asesina profesional. Se me da de maravilla matar, tatuar y espantar a la gente. Y ahora, mi próxima misión es enamorar al poli que nos investiga. El AYER jamás se olvida. HOY no podrás esconderte. El MAÑANA es inevitable. NUNCA fue una opción.",
+      "protagonists": [
+        "Naomi: asesina profesional; su próxima misión es enamorar al policía que las investiga.",
+        "Preston: el policía que investiga a las cuatro."
+      ],
+      "setting": [],
+      "themes": ["familia elegida", "policía que las investiga", "investigación"],
+      "buy": [],
+      "sources": [
+        { "field": "sinopsis oficial", "type": "web", "url": "https://biblioepublibre.com/hoy-arpias-02-jess-gr-anny-peterson-rachel-rp-noelia-frutos/" }
+      ],
+      "_nota": "Autopublicado, sin ISBN. La sinopsis es la frase de apertura del libro mas el texto de la saga.",
+      "verify": ["synopsis", "spice", "door", "hea", "cover", "amazon"]
+    },
+
+    {
+      "id": "manana-arpias",
+      "title": "Mañana",
+      "author": "jess-gr",
+      "coAuthors": ["anny-peterson", "noelia-frutos", "rachel-rp"],
+      "status": "published",
+      "series": { "name": "Arpías", "order": 3 },
+      "publication": { "year": 2026, "publisher": null, "isbn13": null, "pages": 366 },
+      "genres": ["romantic-suspense", "romance-contemporaneo", "spicy"],
+      "tropes": ["found-family", "revenge", "mind-games"],
+      "hea": "UNKNOWN",
+      "cw": ["crimen", "muerte"],
+      "spice": { "level": null, "of": 5, "door": "UNKNOWN", "source": "unknown", "votes": 0, "mean": null, "conflict": false },
+      "synopsis": "El AYER jamás se olvida. HOY no podrás esconderte. El MAÑANA es inevitable. NUNCA fue una opción.\n\nMAÑANA es el tercer libro de ARPÍAS, una saga de romance, acción e intriga protagonizada por cuatro asesinas profesionales que descubrirán que el amor puede ser mucho más peligroso que cualquier misión.\n\nMi nombre es Row. Soy su hermana y poseo el beso de la muerte. Beso a alguien y al día siguiente está muerto. Pero, en este momento, mi objetivo actual ya no es él.",
+      "protagonists": [
+        "Row: tiene el beso de la muerte; su objetivo actual ya no es Thomas."
+      ],
+      "setting": [],
+      "themes": ["familia elegida", "asesinato", "venganza"],
+      "buy": [],
+      "sources": [
+        { "field": "sinopsis oficial", "type": "web", "url": "https://epublandia.com/manana-arpias-03-jess-gr-anny-peterson-rachel-rp-noelia-frutos/" }
+      ],
+      "_nota": "Solo hay una protagonista identificada en el texto publico de este volumen, asi que no se inventa la segunda. Autopublicado, sin ISBN.",
+      "verify": ["synopsis", "spice", "door", "hea", "cw", "cover", "amazon"]
+    },
+
+    {
+      "id": "nunca-arpias",
+      "title": "Nunca",
+      "author": "jess-gr",
+      "coAuthors": ["anny-peterson", "noelia-frutos", "rachel-rp"],
+      "status": "published",
+      "series": { "name": "Arpías", "order": 4 },
+      "publication": { "year": 2026, "publisher": null, "isbn13": null, "pages": null },
+      "genres": ["romantic-suspense", "romance-contemporaneo", "spicy"],
+      "tropes": ["found-family", "angst", "revenge"],
+      "hea": "UNKNOWN",
+      "cw": ["crimen", "muerte"],
+      "spice": { "level": null, "of": 5, "door": "UNKNOWN", "source": "unknown", "votes": 0, "mean": null, "conflict": false },
+      "synopsis": "El AYER jamás se olvida. HOY no podrás esconderte. El MAÑANA es inevitable. NUNCA fue una opción.\n\nNUNCA es el último libro de ARPÍAS, una saga de romance, acción e intriga protagonizada por cuatro asesinas profesionales que descubrirán que el amor puede ser mucho más peligroso que cualquier misión.\n\nMi nombre es Neva. Soy asesina profesional. Y voy a matar al padre de mi hija.",
+      "protagonists": ["Neva: asesina profesional; va a matar al padre de su hija."],
+      "setting": [],
+      "themes": ["familia elegida", "asesinato", "venganza"],
+      "buy": [],
+      "sources": [
+        { "field": "sinopsis oficial", "type": "web", "url": "https://libronera.com/nunca-arpias-4-jess-gr-anny-peterson-rachel-rp-noelia-frutos/" }
+      ],
+      "_nota": "El cuarto y ultimo. No hay numero de paginas ni ISBN publicados, y no se rellenan de memoria: autopilotado, sin ISBN, y el paginado no aparece en ninguna fuente accesible.",
+      "verify": ["synopsis", "spice", "door", "hea", "cw", "pages", "cover", "amazon"]
+    },
+
+    {
+      "id": "despertando-el-deseo",
+      "title": "Despertando el deseo",
+      "author": "carol-branca",
+      "coAuthors": [],
+      "status": "published",
+      "series": { "name": "Vibrating Love", "order": 1 },
+      "publication": { "year": null, "publisher": null, "isbn13": null, "pages": null },
+      "genres": ["romance-erotico", "romance-contemporaneo"],
+      "tropes": ["open-relationship", "slow-burn", "emotional-healing", "forbidden-love"],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": { "level": null, "of": 5, "door": "UNKNOWN", "source": "unknown", "votes": 0, "mean": null, "conflict": false },
+      "synopsis": "Sofía ha dejado de creer en el amor.\n\nDespués de descubrir que su ex llevaba una doble vida, lo último que quiere es volver a entregarse… y mucho menos a un hombre que le proponga algo tan peligroso como la libertad emocional y sexual.\n\nPero cuando él aparece, atractivo, provocador y sin miedo a desearla sin condiciones, Sofía se ve arrastrada a un juego donde el deseo, los límites y el miedo a sentir vuelven a chocar.\n\nDespertando el deseo es una novela romántica erótica intensa, sensual y emocional, donde nada es convencional y donde amar implica atreverse a sentir sin garantías.\n\nPrimer libro de la saga Vibrating Love, una historia adictiva que explora el deseo, el amor libre y las relaciones que transforman.",
+      "protagonists": [
+        "Sofía: ha dejado de creer en el amor después de descubrir la doble vida de su ex.",
+        "David: el hombre que le propone libertad emocional y sexual."
+      ],
+      "setting": [],
+      "themes": ["amor libre", "vulnerabilidad", "deseo"],
+      "buy": [
+        { "label": "Ver en Amazon", "url": "https://www.amazon.es/dp/B07TW6TSY7" }
+      ],
+      "sources": [
+        { "field": "sinopsis oficial", "type": "web", "url": "https://www.amazon.com/dp/B07TW6TSY7" }
+      ],
+      "_nota": "Ebook solo en Amazon, sin ISBN de papel y sin paginado. El año se queda vacio: se podria deducir del ASIN, pero eso es una suposicion, no una fuente. El enlace de Amazon se construyo con el ASIN y hay que confirmarlo a mano, porque Amazon devuelve 503 a las peticiones automaticas.",
+      "verify": ["year", "amazon", "spice", "door", "hea", "cover"]
+    },
+
+    {
+      "id": "deseo-compartido",
+      "title": "Deseo compartido",
+      "author": "carol-branca",
+      "coAuthors": [],
+      "status": "published",
+      "series": { "name": "Vibrating Love", "order": 2 },
+      "publication": { "year": null, "publisher": null, "isbn13": null, "pages": null },
+      "genres": ["romance-erotico", "romance-contemporaneo"],
+      "tropes": ["open-relationship", "slow-burn", "emotional-healing", "tension"],
+      "hea": "UNKNOWN",
+      "cw": ["abuso-emocional"],
+      "spice": { "level": null, "of": 5, "door": "UNKNOWN", "source": "unknown", "votes": 0, "mean": null, "conflict": false },
+      "synopsis": "La relación de David y Sofía atraviesa uno de sus momentos más delicados.\n\nLas dudas, los miedos y las inseguridades afloran cuando poner en práctica una relación abierta y consciente deja de ser solo una idea y se convierte en una experiencia real.\n\nUnas vacaciones en una isla junto a sus amigos, nuevas propuestas y juegos que invitan a explorar el deseo pondrán a prueba sus acuerdos, sus límites y su capacidad de comunicarse con honestidad.\n\nDeseo compartido es la segunda parte de la saga Vibrating Love, una novela romántica erótica sensual y emocional que explora las no monogamias éticas, el deseo y los vínculos desde la intimidad, la complicidad y la verdad.",
+      "protagonists": [
+        "Sofía y David: una pareja que prueba si los acuerdos que pusieron aguantan."
+      ],
+      "setting": ["una isla"],
+      "themes": ["relación abierta", "celos", "comunicación"],
+      "buy": [
+        { "label": "Ver en Amazon", "url": "https://www.amazon.es/dp/B07YBND93T" }
+      ],
+      "sources": [
+        { "field": "sinopsis oficial", "type": "web", "url": "https://www.amazon.com/dp/B07YBND93T" }
+      ],
+      "_nota": "Ebook solo en Amazon, sin ISBN de papel. Año y enlaces por confirmar.",
+      "verify": ["year", "amazon", "spice", "door", "hea", "cover"]
+    },
+
+    {
+      "id": "deseo-liberado",
+      "title": "Deseo liberado",
+      "author": "carol-branca",
+      "coAuthors": [],
+      "status": "published",
+      "series": { "name": "Vibrating Love", "order": 3 },
+      "publication": { "year": null, "publisher": null, "isbn13": null, "pages": null },
+      "genres": ["romance-erotico", "romance-contemporaneo"],
+      "tropes": ["open-relationship", "slow-burn", "emotional-healing", "angst"],
+      "hea": "UNKNOWN",
+      "cw": ["abuso-emocional"],
+      "spice": { "level": null, "of": 5, "door": "UNKNOWN", "source": "unknown", "votes": 0, "mean": null, "conflict": false },
+      "synopsis": "Sofía empieza a sentirse conectada con sus propios deseos.\n\nDeseos nuevos, compartidos, explorados con conciencia… pero también llenos de dudas, miedos y preguntas incómodas.\n\nPoner en práctica una relación abierta no significa que todo sea fácil.\n\nLa gestión de los celos, las inseguridades y las heridas que todavía pesan obligarán a David y Sofía a enfrentarse a sus propios límites emocionales y a revisar los acuerdos que creían sólidos.\n\nDeseo liberado es la tercera parte de la saga Vibrating Love, una novela romántica erótica intensa y emocional que profundiza en las no monogamias éticas, el deseo consciente y la complejidad real de los vínculos cuando se elige amar desde la honestidad.",
+      "protagonists": [
+        "Sofía y David: revisan los acuerdos que creían sólidos."
+      ],
+      "setting": [],
+      "themes": ["relación abierta", "celos", "heridas antiguas"],
+      "buy": [
+        { "label": "Ver en Amazon", "url": "https://www.amazon.es/dp/B081QW5GWW" }
+      ],
+      "sources": [
+        { "field": "sinopsis oficial", "type": "web", "url": "https://www.amazon.com/dp/B081QW5GWW" }
+      ],
+      "_nota": "Ebook solo en Amazon, sin ISBN de papel. Año y enlaces por confirmar.",
+      "verify": ["year", "amazon", "spice", "door", "hea", "cover"]
+    },
+
+    {
+      "id": "mas-alla-del-deseo",
+      "title": "Más allá del deseo",
+      "author": "carol-branca",
+      "coAuthors": [],
+      "status": "published",
+      "series": { "name": "Vibrating Love", "order": 4 },
+      "publication": { "year": 2020, "publisher": null, "isbn13": null, "pages": null },
+      "genres": ["romance-erotico", "romance-contemporaneo"],
+      "tropes": ["open-relationship", "threesome", "emotional-healing", "slow-burn"],
+      "hea": "UNKNOWN",
+      "cw": ["abuso-emocional"],
+      "spice": { "level": null, "of": 5, "door": "UNKNOWN", "source": "unknown", "votes": 0, "mean": null, "conflict": false },
+      "synopsis": "Cuando el amor y el deseo se sostienen desde la libertad, la confianza y los acuerdos conscientes, los vínculos se transforman.\n\nPero amar a más de una persona también implica afrontar miedos profundos, revisar límites y asumir decisiones que no siempre son fáciles.\n\nA medida que los sentimientos de Sofía por sus amores se vuelven más intensos, deberá aprender a gestionar los celos, trabajar sus inseguridades, enfrentarse al juicio externo y mantener el equilibrio entre lo que desea y lo que necesita para sentirse en paz consigo misma.\n\nMás allá del deseo es la cuarta y última parte de la saga Vibrating Love, una novela romántica erótica intensa y emocional que explora las no monogamias éticas, el deseo consciente y la magia de amar con honestidad hasta las últimas consecuencias.",
+      "protagonists": [
+        "Sofía: tiene que aprender a gestionar los celos y el juicio externo."
+      ],
+      "setting": [],
+      "themes": ["relación abierta", "amor a tres", "equilibrio personal"],
+      "buy": [
+        { "label": "Ver en Amazon", "url": "https://www.amazon.es/dp/B08B37HNL3" }
+      ],
+      "sources": [
+        { "field": "sinopsis oficial", "type": "web", "url": "https://www.amazon.com/dp/B08B37HNL3" },
+        { "field": "fecha de publicacion", "type": "web", "url": "http://persiguiendoycreandosuenos.blogspot.com/2020/06/" }
+      ],
+      "_nota": "El cuarto y ultimo. Este si tiene fecha: un blog de resenas la situa el 26 de junio de 2020. Los otros tres no la tienen publicada en ninguna fuente accesible y se quedan sin año. Amazon no responde a las peticiones automaticas, de ahi que el ASIN se construya a mano.",
+      "verify": ["year", "amazon", "spice", "door", "hea", "cover"]
+    }
+  ]
+}

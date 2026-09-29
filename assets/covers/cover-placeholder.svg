@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-labelledby="title">
+  <title id="title">Portada pendiente</title>
+  <rect width="600" height="900" fill="#21131d"/>
+  <path d="M0 680C180 580 370 720 600 590V900H0Z" fill="#351522"/>
+  <circle cx="450" cy="170" r="105" fill="#d9b878" opacity=".18"/>
+  <path d="M90 170h420M130 205h340" stroke="#d9b878" opacity=".45"/>
+  <text x="300" y="430" text-anchor="middle" fill="#f7f1f0" font-family="Georgia,serif" font-size="38" letter-spacing="5">VELVET</text>
+  <text x="300" y="470" text-anchor="middle" fill="#d9b878" font-family="Arial,sans-serif" font-size="16" letter-spacing="8">PAGES</text>
+  <path d="M165 745h270M205 775h190" stroke="#e5486e" stroke-width="4" stroke-linecap="round"/>
+</svg>

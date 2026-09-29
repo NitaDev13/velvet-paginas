@@ -1,0 +1,235 @@
+{
+ "schemaVersion": "2.0.0",
+ "note": "Autoras del catálogo. Ninguna tiene trato preferente: la web no destaca a nadie. 'featured' existe únicamente para el carrusel rotativo de novedades, que cambia solo. 'bio' queda en null hasta que haya una fuente o la redacte la autora.",
+ "authors": [
+  {
+   "id": "tania-algarra",
+   "name": "Tania Algarra",
+   "bio": null,
+   "links": [
+    {
+     "label": "Web de la autora",
+     "url": "https://taniaalgarra.netlify.app"
+    }
+   ],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "megan-maxwell",
+   "name": "Megan Maxwell",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "elisabet-benavent",
+   "name": "Elísabet Benavent",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "alice-kellen",
+   "name": "Alice Kellen",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "joana-marcus",
+   "name": "Joana Marcus",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "mercedes-ron",
+   "name": "Mercedes Ron",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "caroline-peckham",
+   "name": "Caroline Peckham",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "susanne-valenti",
+   "name": "Susanne Valenti",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "lena-valenti",
+   "name": "Lena Valenti",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "jess-gr",
+   "name": "Jess Gr.",
+   "bio": null,
+   "links": [
+    {
+     "label": "Web de la autora",
+     "url": "https://jessgr.net"
+    }
+   ],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "noa-xireau",
+   "name": "Noa Xireau",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "inma-rubiales",
+   "name": "Inma Rubiales",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "cherry-chic",
+   "name": "Cherry Chic",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "noe-casado",
+   "name": "Noe Casado",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "victoria-vilchez",
+   "name": "Victoria Vílchez",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "kate-danon",
+   "name": "Kate Danon",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "rachel-reid",
+   "name": "Rachel Reid",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "rebecca-yarros",
+   "name": "Rebecca Yarros",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "chloe-walsh",
+   "name": "Chloe Walsh",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "emma-gil",
+   "name": "Emma Gil",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "runyx",
+   "name": "RuNyx",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "mimmi-kass",
+   "name": "Mimmi Kass",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "nerea-pascual",
+   "name": "Nerea Pascual",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "estrella-correa",
+   "name": "Estrella Correa",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "id": "andrea-longarela",
+   "name": "Andrea Longarela",
+   "bio": null,
+   "links": [],
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "links": [],
+   "bio": null,
+   "id": "navessa-allen",
+   "name": "Navessa Allen",
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "links": [],
+   "bio": "Científica biomédica escocesa que escribe con personajes moralmente grises y historias que son una montaña rusa emocional para quienes las leen.",
+   "id": "leigh-rivers",
+   "name": "Leigh Rivers",
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "links": [],
+   "bio": null,
+   "id": "carol-branca",
+   "name": "Carol Branca",
+   "verifiedAt": "2026-09-25",
+   "_nota": "En Amazon figura como Carol Branca Pombo. La saga lleva por nombre en inglés Vibrating Love, pero los cuatro libros tienen título en castellano. A la espera de su web."
+  },
+  {
+   "links": [],
+   "bio": null,
+   "id": "anny-peterson",
+   "name": "Anny Peterson",
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "links": [],
+   "bio": null,
+   "id": "rachel-rp",
+   "name": "Rachel RP",
+   "verifiedAt": "2026-09-25"
+  },
+  {
+   "links": [],
+   "bio": null,
+   "id": "noelia-frutos",
+   "name": "Noelia Frutos",
+   "verifiedAt": "2026-09-25"
+  }
+ ],
+ "generatedAt": "2026-09-25"
+}

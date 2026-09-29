@@ -1,0 +1,3157 @@
+{
+  "schemaVersion": "2.0.0",
+  "generatedAt": "2026-09-25",
+  "policy": {
+    "noInventedData": true,
+    "rule": "Un campo que no tenga fuente verificable queda en null y se anota en 'verify'. El build nunca rellena un hueco por su cuenta.",
+    "spiceDefault": "El nivel viene de la autora, de una fuente editorial o de un consenso de lectoras. 'conflict: true' marca que las dos fuentes disponibles no coinciden.",
+    "coverAttribution": "Cada portada guarda de dónde salió. Las imágenes servidas desde una API de portadas se cachean en el repositorio con atribución."
+  },
+  "books": [
+    {
+      "id": "clausula-de-convivencia",
+      "title": "Cláusula de Convivencia",
+      "author": "tania-algarra",
+      "coAuthors": [],
+      "status": "published",
+      "series": null,
+      "publication": {
+        "year": null,
+        "publisher": null,
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "romance-contemporaneo"
+      ],
+      "tropes": [
+        "boss-employee",
+        "forced-proximity",
+        "slow-burn"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 3,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Una novela de romance contemporáneo donde la cercanía forzada y las normas de convivencia en el entorno laboral ponen a prueba la tensión y la química entre los protagonistas a fuego lento.",
+      "protagonists": [],
+      "setting": [],
+      "themes": [],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/clausula-convivencia.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/clausula-de-convivencia-240.webp",
+          "480": "assets/covers/generated/clausula-de-convivencia-480.webp",
+          "960": "assets/covers/generated/clausula-de-convivencia-960.webp"
+        },
+        "width": 311,
+        "height": 500
+      },
+      "buy": [
+        {
+          "label": "Amazon",
+          "url": "https://www.amazon.es/dp/B0HFP5PDXC"
+        }
+      ],
+      "sources": [
+        {
+          "field": "amazon",
+          "type": "user"
+        },
+        {
+          "field": "author",
+          "type": "user"
+        }
+      ],
+      "verify": [
+        "publication",
+        "synopsis",
+        "hea",
+        "cw",
+        "door",
+        "protagonists",
+        "setting"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "cimientos-del-deseo",
+      "title": "Cimientos del Deseo",
+      "author": "tania-algarra",
+      "coAuthors": [],
+      "status": "published",
+      "series": null,
+      "publication": {
+        "year": null,
+        "publisher": null,
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "romance-contemporaneo",
+        "spicy"
+      ],
+      "tropes": [
+        "grumpy-x-sunshine",
+        "second-chance",
+        "tension"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 4,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Una historia cargada de tensión y opuestos que se atraen, donde las segundas oportunidades obligan a reconstruir los cimientos de una relación marcada por el pasado.",
+      "protagonists": [],
+      "setting": [],
+      "themes": [],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/cimientos-del-deseo.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/cimientos-del-deseo-240.webp",
+          "480": "assets/covers/generated/cimientos-del-deseo-480.webp",
+          "960": "assets/covers/generated/cimientos-del-deseo-960.webp"
+        },
+        "width": 313,
+        "height": 500
+      },
+      "buy": [
+        {
+          "label": "Amazon",
+          "url": "https://www.amazon.es/dp/B0HGC4WXXK"
+        }
+      ],
+      "sources": [
+        {
+          "field": "amazon",
+          "type": "user"
+        },
+        {
+          "field": "author",
+          "type": "user"
+        }
+      ],
+      "verify": [
+        "publication",
+        "synopsis",
+        "hea",
+        "cw",
+        "door",
+        "protagonists",
+        "setting"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "luna",
+      "title": "Luna",
+      "author": "tania-algarra",
+      "coAuthors": [],
+      "status": "upcoming",
+      "series": null,
+      "publication": {
+        "year": null,
+        "publisher": null,
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [],
+      "tropes": [],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": null,
+      "protagonists": [],
+      "setting": [],
+      "themes": [],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/Portada_definitivasi.png"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/luna-240.webp",
+          "480": "assets/covers/generated/luna-480.webp",
+          "960": "assets/covers/generated/luna-960.webp"
+        },
+        "width": 1024,
+        "height": 1536
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "cover",
+          "type": "user",
+          "note": "Usar solo la portada aportada por la autora."
+        }
+      ],
+      "verify": [
+        "spice",
+        "genres",
+        "tropes",
+        "synopsis",
+        "hea",
+        "publication"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "pideme-lo-que-quieras",
+      "title": "Pídeme lo que quieras",
+      "author": "megan-maxwell",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Pídeme lo que quieras",
+        "order": 1
+      },
+      "publication": {
+        "year": 2012,
+        "publisher": null,
+        "isbn13": "9788408112181",
+        "pages": null
+      },
+      "genres": [
+        "spicy",
+        "romance-erotico",
+        "romance-contemporaneo"
+      ],
+      "tropes": [
+        "bdsm",
+        "boss-employee"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 5,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Judith Flores es una chica normal que comienza a trabajar en una empresa alemana. Allí conoce a Eric Zimmerman, un atractivo empresario con quien inicia una apasionada y liberadora relación basada en el juego erótico y el cumplimiento de fantasías.",
+      "protagonists": [
+        "Judith Flores",
+        "Eric Zimmerman"
+      ],
+      "setting": [
+        "Madrid",
+        "España",
+        "Alemania"
+      ],
+      "themes": [],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/pideme-lo-que-quieras.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto"
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "publication/protagonists/setting",
+          "type": "web",
+          "url": "https://es.wikipedia.org/wiki/P%C3%ADdeme_lo_que_quieras"
+        },
+        {
+          "field": "isbn",
+          "type": "user"
+        }
+      ],
+      "verify": [
+        "publisher",
+        "pages",
+        "hea",
+        "door",
+        "cw"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "un-cuento-perfecto",
+      "title": "Un cuento perfecto",
+      "author": "elisabet-benavent",
+      "coAuthors": [],
+      "status": "published",
+      "series": null,
+      "publication": {
+        "year": 2020,
+        "publisher": "Suma",
+        "isbn13": "9788491291916",
+        "pages": null
+      },
+      "genres": [
+        "romance-contemporaneo"
+      ],
+      "tropes": [
+        "fake-dating",
+        "enemies-to-lovers"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 3,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Margot lo tiene todo en la vida, pero de repente se siente vacía tras romper su compromiso. Por caprichos del destino, cruza su camino con David, un chico caótico que parece pertenecer a un mundo totalmente opuesto al suyo.",
+      "protagonists": [
+        "Margot",
+        "Filippo",
+        "David"
+      ],
+      "setting": [],
+      "themes": [
+        "identidad",
+        "expectativas personales"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/un-cuento-perfecto.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/un-cuento-perfecto-240.webp",
+          "480": "assets/covers/generated/un-cuento-perfecto-480.webp",
+          "960": "assets/covers/generated/un-cuento-perfecto-960.webp"
+        },
+        "width": 326,
+        "height": 500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "publication/protagonists/synopsis",
+          "type": "web",
+          "url": "https://es.wikipedia.org/wiki/Un_cuento_perfecto"
+        },
+        {
+          "field": "publisher",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/novela-romantica/115604-libro-un-cuento-perfecto"
+        },
+        {
+          "field": "isbn",
+          "type": "user"
+        }
+      ],
+      "verify": [
+        "pages",
+        "hea",
+        "door",
+        "cw"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "el-dia-que-dejo-de-nevar-en-alaska",
+      "title": "El día que dejó de nevar en Alaska",
+      "author": "alice-kellen",
+      "coAuthors": [],
+      "status": "published",
+      "series": null,
+      "publication": {
+        "year": 2017,
+        "publisher": "Titania",
+        "isbn13": "9788416327386",
+        "pages": 352
+      },
+      "genres": [
+        "romance-contemporaneo"
+      ],
+      "tropes": [
+        "slow-burn",
+        "emotional-healing",
+        "small-town"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 2,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Heather huye a un pequeño pueblo en medio de Alaska para escapar de su pasado y recomponer los pedazos de su vida, encontrando en un enigmático compañero de trabajo un refugio inesperado y lleno de cicatrices.",
+      "protagonists": [
+        "Heather",
+        "Nilak"
+      ],
+      "setting": [
+        "Alaska"
+      ],
+      "themes": [
+        "segundas oportunidades",
+        "sanación emocional"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/el-dia-que-dejo-de-nevar.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/el-dia-que-dejo-de-nevar-en-alaska-240.webp",
+          "480": "assets/covers/generated/el-dia-que-dejo-de-nevar-en-alaska-480.webp",
+          "960": "assets/covers/generated/el-dia-que-dejo-de-nevar-en-alaska-960.webp"
+        },
+        "width": 332,
+        "height": 500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "publication/pages/protagonists/setting",
+          "type": "web",
+          "url": "https://www.lecturalia.com/libro/100064/el-dia-que-dejo-de-nevar-en-alaska"
+        },
+        {
+          "field": "synopsis",
+          "type": "user"
+        },
+        {
+          "field": "isbn",
+          "type": "user"
+        }
+      ],
+      "verify": [
+        "series",
+        "hea",
+        "door",
+        "cw"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "antes-de-diciembre",
+      "title": "Antes de diciembre",
+      "author": "joana-marcus",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Meses a tu lado",
+        "order": 1
+      },
+      "publication": {
+        "year": 2021,
+        "publisher": "Montena",
+        "isbn13": "9788418483448",
+        "pages": null
+      },
+      "genres": [
+        "new-adult",
+        "romance-contemporaneo"
+      ],
+      "tropes": [
+        "college-romance",
+        "fake-dating"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 1,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Jenna empieza su primer año de universidad lejos de casa, enfrentándose a un mundo completamente nuevo donde las reglas cambian y un pacto temporal con un chico popular alterará por completo su estabilidad emocional.",
+      "protagonists": [
+        "Jenna Brown",
+        "Ross"
+      ],
+      "setting": [
+        "universidad"
+      ],
+      "themes": [
+        "amistad",
+        "relaciones",
+        "vida universitaria"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/antes-de-diciembre.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/antes-de-diciembre-240.webp",
+          "480": "assets/covers/generated/antes-de-diciembre-480.webp",
+          "960": "assets/covers/generated/antes-de-diciembre-960.webp"
+        },
+        "width": 325,
+        "height": 500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "series/isbn/protagonists",
+          "type": "web",
+          "url": "https://www.casadellibro.com/libro-antes-de-diciembre/9788418483448/12271833"
+        },
+        {
+          "field": "synopsis",
+          "type": "user"
+        }
+      ],
+      "verify": [
+        "pages",
+        "publisher",
+        "hea",
+        "door",
+        "cw"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "culpa-mia",
+      "title": "Culpa mía",
+      "author": "mercedes-ron",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Culpables",
+        "order": 1
+      },
+      "publication": {
+        "year": 2017,
+        "publisher": "Montena",
+        "isbn13": "9788490438725",
+        "pages": null
+      },
+      "genres": [
+        "new-adult",
+        "dark-romance",
+        "romance-contemporaneo",
+        "romance-juvenil"
+      ],
+      "tropes": [
+        "enemies-to-lovers",
+        "forbidden-love",
+        "stepbrothers"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 3,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Noah deja su ciudad y su novio para mudarse a la mansión del acaudalado marido de su madre, donde conoce a Nick, su nuevo hermanastro, un joven peligroso, atractivo y con secretos oscuros que la arrastrarán a un amor prohibido.",
+      "protagonists": [
+        "Noah",
+        "Nick"
+      ],
+      "setting": [],
+      "themes": [
+        "amor prohibido",
+        "doble vida",
+        "carreras ilegales"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/culpa-mia.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/culpa-mia-240.webp",
+          "480": "assets/covers/generated/culpa-mia-480.webp",
+          "960": "assets/covers/generated/culpa-mia-960.webp"
+        },
+        "width": 353,
+        "height": 500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "publication/series/genres",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/romantica/11801-ebook-culpa-mia"
+        },
+        {
+          "field": "synopsis",
+          "type": "user"
+        }
+      ],
+      "verify": [
+        "pages",
+        "hea",
+        "door",
+        "cw",
+        "setting"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "culpa-tuya",
+      "title": "Culpa tuya",
+      "author": "mercedes-ron",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Culpables",
+        "order": 2
+      },
+      "publication": {
+        "year": null,
+        "publisher": null,
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "new-adult",
+        "romance-contemporaneo"
+      ],
+      "tropes": [
+        "forbidden-love"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 3,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "La relación entre Noah y Nick pasa por su peor momento debido a los celos, la presión familiar y los fantasmas del pasado que amenazan con destruir el fuerte vínculo que han construido.",
+      "protagonists": [
+        "Noah",
+        "Nick"
+      ],
+      "setting": [],
+      "themes": [
+        "celos",
+        "presión familiar",
+        "segundas oportunidades"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/culpa-tuya.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/culpa-tuya-240.webp",
+          "480": "assets/covers/generated/culpa-tuya-480.webp",
+          "960": "assets/covers/generated/culpa-tuya-960.webp"
+        },
+        "width": 1684,
+        "height": 2560
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "synopsis/series",
+          "type": "user"
+        }
+      ],
+      "verify": [
+        "publication",
+        "isbn13",
+        "tropes",
+        "hea",
+        "door",
+        "cw",
+        "genres"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "culpa-nuestra",
+      "title": "Culpa nuestra",
+      "author": "mercedes-ron",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Culpables",
+        "order": 3
+      },
+      "publication": {
+        "year": null,
+        "publisher": null,
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "new-adult",
+        "romance-contemporaneo"
+      ],
+      "tropes": [
+        "forbidden-love"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 3,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "El desenlace de la trilogía Culpables, donde Noah y Nick tendrán que decidir si su amor es lo suficientemente fuerte para superar todos los obstáculos y las pruebas definitivas del destino.",
+      "protagonists": [
+        "Noah",
+        "Nick"
+      ],
+      "setting": [],
+      "themes": [
+        "amor prohibido",
+        "destino"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/culpa-nuestra.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/culpa-nuestra-240.webp",
+          "480": "assets/covers/generated/culpa-nuestra-480.webp",
+          "960": "assets/covers/generated/culpa-nuestra-960.webp"
+        },
+        "width": 353,
+        "height": 500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "synopsis/series",
+          "type": "user"
+        }
+      ],
+      "verify": [
+        "publication",
+        "isbn13",
+        "tropes",
+        "hea",
+        "door",
+        "cw",
+        "genres"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "marfil",
+      "title": "Marfil",
+      "author": "mercedes-ron",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "En marfil",
+        "order": 1
+      },
+      "publication": {
+        "year": 2019,
+        "publisher": "Montena",
+        "isbn13": "9788417460648",
+        "pages": null
+      },
+      "genres": [
+        "new-adult",
+        "dark-romance",
+        "romance-contemporaneo"
+      ],
+      "tropes": [
+        "bodyguard",
+        "forbidden-love",
+        "angst"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 2,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Marfil es una joven de Nueva York cuya vida da un vuelco absoluto tras ser secuestrada, introduciéndola en un círculo elitista de secretos, mentiras y una peligrosa atracción hacia quien la rodea.",
+      "protagonists": [
+        "Marfil"
+      ],
+      "setting": [
+        "Nueva York"
+      ],
+      "themes": [
+        "secuestro",
+        "mentiras",
+        "elite social"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/marfil.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/marfil-240.webp",
+          "480": "assets/covers/generated/marfil-480.webp",
+          "960": "assets/covers/generated/marfil-960.webp"
+        },
+        "width": 600,
+        "height": 900
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "isbn/synopsis/series",
+          "type": "user"
+        },
+        {
+          "field": "publisher/year",
+          "type": "web",
+          "url": "https://openlibrary.org/isbn/9788417460648",
+          "verifiedAt": "2026-09-25"
+        }
+      ],
+      "verify": [
+        "year",
+        "publisher",
+        "pages",
+        "hea",
+        "door",
+        "cw",
+        "protagonists"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "zodiac-academy-1-el-despertar",
+      "title": "Zodiac Academy 1: El despertar",
+      "author": "caroline-peckham",
+      "coAuthors": [
+        "susanne-valenti"
+      ],
+      "status": "published",
+      "series": {
+        "name": "Zodiac Academy",
+        "order": 1
+      },
+      "publication": {
+        "year": 2026,
+        "publisher": "Crossbooks",
+        "isbn13": "9788408324317",
+        "pages": 480
+      },
+      "genres": [
+        "romantasy",
+        "dark-romance",
+        "romance-juvenil",
+        "fantasia"
+      ],
+      "tropes": [
+        "bully-to-lovers",
+        "fae",
+        "academy"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 4,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Las gemelas Darcy y Tory Vega descubren que son herederas de Solaria y deben entrar en Zodiac Academy para demostrar que son dignas de su legado.",
+      "protagonists": [
+        "Darcy Vega",
+        "Tory Vega"
+      ],
+      "setting": [
+        "Solaria",
+        "Zodiac Academy"
+      ],
+      "themes": [
+        "magia elemental",
+        "astrología",
+        "criaturas sobrenaturales"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/zodiac-academy.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/zodiac-academy-1-el-despertar-240.webp",
+          "480": "assets/covers/generated/zodiac-academy-1-el-despertar-480.webp",
+          "960": "assets/covers/generated/zodiac-academy-1-el-despertar-960.webp"
+        },
+        "width": 333,
+        "height": 500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "publication/series/genres/protagonists/setting/synopsis",
+          "type": "web",
+          "url": "https://www.planetadelibros.com/libro-zodiac-academy-1-el-despertar/454669"
+        },
+        {
+          "field": "themes",
+          "type": "web",
+          "url": "https://www.simonandschuster.com/books/Zodiac-Academy-1-The-Awakening/Caroline-Peckham/Zodiac-Academy/9781916926257"
+        }
+      ],
+      "verify": [
+        "year",
+        "door",
+        "hea",
+        "cw"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "el-libro-de-jade",
+      "title": "El libro de Jade",
+      "author": "lena-valenti",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Saga Vanir",
+        "order": 1
+      },
+      "publication": {
+        "year": 2010,
+        "publisher": "Editorial Vanir",
+        "isbn13": "9788493817008",
+        "pages": 560
+      },
+      "genres": [
+        "paranormal",
+        "romantasy"
+      ],
+      "tropes": [
+        "norse-mythology",
+        "fated-mates",
+        "urban-fantasy",
+        "mythological"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 4,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Caleb, un vanirio creado por los dioses nórdicos, llega a Barcelona para investigar una organización que persigue a los suyos y secuestra a Eileen, cuya historia familiar está conectada con el conflicto.",
+      "protagonists": [
+        "Caleb",
+        "Eileen Ernepo"
+      ],
+      "setting": [
+        "Barcelona"
+      ],
+      "themes": [
+        "mitología nórdica",
+        "clanes",
+        "seres inmortales",
+        "magia"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/saga-vanir.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/el-libro-de-jade-240.webp",
+          "480": "assets/covers/generated/el-libro-de-jade-480.webp",
+          "960": "assets/covers/generated/el-libro-de-jade-960.webp"
+        },
+        "width": 1014,
+        "height": 1500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "publication/series/protagonists/setting/synopsis",
+          "type": "web",
+          "url": "https://editorialvanir.com/tienda2/saga-vanir/13-el-libro-de-jade.html"
+        }
+      ],
+      "verify": [
+        "door",
+        "hea",
+        "cw"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "zarco",
+      "title": "Zarco",
+      "author": "jess-gr",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Clan Z",
+        "order": 1
+      },
+      "publication": {
+        "year": null,
+        "publisher": null,
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "dark-romance",
+        "spicy"
+      ],
+      "tropes": [
+        "mafia-romance",
+        "captive",
+        "morally-grey",
+        "forced-proximity"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 5,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "catalog",
+        "votes": 0,
+        "mean": null,
+        "conflict": true
+      },
+      "synopsis": "El Clan Z controla Arizona hasta que sus hombres secuestran y meten en casa a una paramédica. Ella es valiente, no parece sentir miedo y Zarco decide quedársela.",
+      "protagonists": [
+        "Zarco",
+        "la paramédica"
+      ],
+      "setting": [
+        "Arizona"
+      ],
+      "themes": [
+        "poder",
+        "obsesión",
+        "crimen organizado"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/zarco.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/zarco-240.webp",
+          "480": "assets/covers/generated/zarco-480.webp",
+          "960": "assets/covers/generated/zarco-960.webp"
+        },
+        "width": 793,
+        "height": 1200
+      },
+      "buy": [
+        {
+          "label": "Web de la autora",
+          "url": "https://jessgr.net/producto/zarco/"
+        }
+      ],
+      "sources": [
+        {
+          "field": "synopsis/series",
+          "type": "web",
+          "url": "https://jessgr.net/producto/zarco/"
+        }
+      ],
+      "verify": [
+        "spice",
+        "publication",
+        "isbn13",
+        "hea",
+        "door",
+        "cw",
+        "protagonists"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "lagos",
+      "title": "Lagos",
+      "author": "jess-gr",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Clan Z",
+        "order": 2
+      },
+      "publication": {
+        "year": null,
+        "publisher": null,
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "dark-romance",
+        "spicy"
+      ],
+      "tropes": [
+        "marriage-of-convenience",
+        "obsession"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Un hombre acepta casarse con la hermana de su socio para tomar distancia de la mujer que ama. Vanessa será su escudo, pero también su nueva obsesión.",
+      "protagonists": [
+        "Vanessa"
+      ],
+      "setting": [],
+      "themes": [
+        "matrimonio de conveniencia",
+        "distancia",
+        "obsesión"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/lagos.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/lagos-240.webp",
+          "480": "assets/covers/generated/lagos-480.webp",
+          "960": "assets/covers/generated/lagos-960.webp"
+        },
+        "width": 968,
+        "height": 1500
+      },
+      "buy": [
+        {
+          "label": "Web de la autora",
+          "url": "https://jessgr.net/producto/lagos/"
+        }
+      ],
+      "sources": [
+        {
+          "field": "synopsis/series",
+          "type": "web",
+          "url": "https://jessgr.net/producto/lagos/"
+        }
+      ],
+      "verify": [
+        "spice",
+        "publication",
+        "isbn13",
+        "hea",
+        "door",
+        "cw",
+        "protagonists",
+        "setting"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "alex",
+      "title": "Alex",
+      "author": "jess-gr",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Clan Z",
+        "order": 3
+      },
+      "publication": {
+        "year": null,
+        "publisher": null,
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "dark-romance",
+        "spicy"
+      ],
+      "tropes": [
+        "revenge",
+        "second-chance"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Alex dejó vivir a quien lo traicionó cinco años atrás. Ahora el destino la devuelve a su camino y él planea cobrar su venganza, aunque antes debe averiguar si el niño que ella tiene es suyo.",
+      "protagonists": [
+        "Alex"
+      ],
+      "setting": [],
+      "themes": [
+        "venganza",
+        "segundas oportunidades",
+        "paternidad"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/alex.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/alex-240.webp",
+          "480": "assets/covers/generated/alex-480.webp",
+          "960": "assets/covers/generated/alex-960.webp"
+        },
+        "width": 452,
+        "height": 700
+      },
+      "buy": [
+        {
+          "label": "Web de la autora",
+          "url": "https://jessgr.net/producto/alex/"
+        }
+      ],
+      "sources": [
+        {
+          "field": "synopsis/series",
+          "type": "web",
+          "url": "https://jessgr.net/producto/alex/"
+        }
+      ],
+      "verify": [
+        "spice",
+        "publication",
+        "isbn13",
+        "hea",
+        "door",
+        "cw",
+        "protagonists",
+        "setting"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "oscar",
+      "title": "Oscar",
+      "author": "jess-gr",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Clan Z",
+        "order": 4
+      },
+      "publication": {
+        "year": null,
+        "publisher": null,
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "dark-romance",
+        "spicy"
+      ],
+      "tropes": [
+        "obsession"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Oscar se presenta como un monstruo dispuesto a quemar el mundo para quedarse con la chica, mientras su historia explora la amistad, la locura, el control y la obsesión.",
+      "protagonists": [
+        "Oscar"
+      ],
+      "setting": [],
+      "themes": [
+        "obsesión",
+        "amistad",
+        "control"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/oscar.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/oscar-240.webp",
+          "480": "assets/covers/generated/oscar-480.webp",
+          "960": "assets/covers/generated/oscar-960.webp"
+        },
+        "width": 780,
+        "height": 1200
+      },
+      "buy": [
+        {
+          "label": "Web de la autora",
+          "url": "https://jessgr.net/producto/oscar/"
+        }
+      ],
+      "sources": [
+        {
+          "field": "synopsis/series",
+          "type": "web",
+          "url": "https://jessgr.net/producto/oscar/"
+        }
+      ],
+      "verify": [
+        "spice",
+        "publication",
+        "isbn13",
+        "hea",
+        "door",
+        "cw",
+        "protagonists",
+        "setting"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "beni",
+      "title": "Beni",
+      "author": "jess-gr",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Clan Z",
+        "order": 5
+      },
+      "publication": {
+        "year": null,
+        "publisher": null,
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "dark-romance",
+        "spicy"
+      ],
+      "tropes": [
+        "addiction"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Beni Urriaga es un chico herido y perdido, protagonista de la quinta parte de la saga Clan Z.",
+      "protagonists": [
+        "Beni Urriaga"
+      ],
+      "setting": [],
+      "themes": [
+        "adicción",
+        "ferida emocional"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/beni.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/beni-240.webp",
+          "480": "assets/covers/generated/beni-480.webp",
+          "960": "assets/covers/generated/beni-960.webp"
+        },
+        "width": 973,
+        "height": 1500
+      },
+      "buy": [
+        {
+          "label": "Web de la autora",
+          "url": "https://jessgr.net/producto/beni/"
+        }
+      ],
+      "sources": [
+        {
+          "field": "synopsis/series",
+          "type": "web",
+          "url": "https://jessgr.net/producto/beni/"
+        }
+      ],
+      "verify": [
+        "spice",
+        "synopsis",
+        "publication",
+        "isbn13",
+        "hea",
+        "door",
+        "cw",
+        "setting"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "el-cuento-del-cazador",
+      "title": "El Cuento del Cazador",
+      "author": "noa-xireau",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Cuentos del Cazador",
+        "order": 1
+      },
+      "publication": {
+        "year": null,
+        "publisher": null,
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "dark-romance"
+      ],
+      "tropes": [
+        "enemies-to-lovers",
+        "mind-games",
+        "romantic-suspense"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 4,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "catalog",
+        "votes": 0,
+        "mean": null,
+        "conflict": true
+      },
+      "synopsis": "Una novela de romance oscuro y suspense donde los juegos mentales y la caza psicológica marcan el ritmo de una relación al límite.",
+      "protagonists": [],
+      "setting": [],
+      "themes": [
+        "juegos de poder",
+        "caza psicológica"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/el-cuento-del-cazador.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/el-cuento-del-cazador-240.webp",
+          "480": "assets/covers/generated/el-cuento-del-cazador-480.webp",
+          "960": "assets/covers/generated/el-cuento-del-cazador-960.webp"
+        },
+        "width": 313,
+        "height": 500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "synopsis/series",
+          "type": "user"
+        }
+      ],
+      "verify": [
+        "spice",
+        "publication",
+        "isbn13",
+        "hea",
+        "door",
+        "cw",
+        "protagonists"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "el-cuento-de-la-presa",
+      "title": "El cuento de la Presa",
+      "author": "noa-xireau",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Cuentos del Cazador",
+        "order": 2
+      },
+      "publication": {
+        "year": null,
+        "publisher": null,
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "dark-romance"
+      ],
+      "tropes": [
+        "enemies-to-lovers",
+        "mind-games"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": null,
+      "protagonists": [],
+      "setting": [],
+      "themes": [],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "local",
+          "path": "assets/covers/el-cuento-de-la-presa.jpg"
+        },
+        "sourceUrl": null,
+        "credited": "portada aportada al proyecto",
+        "sizes": {
+          "240": "assets/covers/generated/el-cuento-de-la-presa-240.webp",
+          "480": "assets/covers/generated/el-cuento-de-la-presa-480.webp",
+          "960": "assets/covers/generated/el-cuento-de-la-presa-960.webp"
+        },
+        "width": 313,
+        "height": 500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "existence",
+          "type": "user",
+          "note": "Título confirmado por la autora. Sinopsis sin documentar."
+        }
+      ],
+      "verify": [
+        "synopsis",
+        "spice",
+        "publication",
+        "isbn13",
+        "hea",
+        "door",
+        "cw",
+        "protagonists",
+        "series"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "hasta-que-nos-quedemos-sin-estrellas",
+      "title": "Hasta que nos quedemos sin estrellas",
+      "author": "inma-rubiales",
+      "coAuthors": [],
+      "status": "published",
+      "series": null,
+      "publication": {
+        "year": null,
+        "publisher": null,
+        "isbn13": "9788408252276",
+        "pages": null
+      },
+      "genres": [
+        "new-adult",
+        "romance-contemporaneo"
+      ],
+      "tropes": [
+        "emotional-healing",
+        "opposites-attract"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 1,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": null,
+      "protagonists": [],
+      "setting": [],
+      "themes": [],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "isbn",
+          "isbn13": "9788408252276"
+        },
+        "sourceUrl": "https://covers.openlibrary.org/b/isbn/9788408252276-L.jpg",
+        "credited": "Open Library Covers"
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "isbn/spice/genres/tropes",
+          "type": "user"
+        }
+      ],
+      "verify": [
+        "synopsis",
+        "year",
+        "publisher",
+        "pages",
+        "series",
+        "hea",
+        "door",
+        "cw",
+        "protagonists",
+        "cover"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "el-mapa-de-los-anhelos",
+      "title": "El mapa de los anhelos",
+      "author": "alice-kellen",
+      "coAuthors": [],
+      "status": "published",
+      "series": null,
+      "publication": {
+        "year": 2022,
+        "publisher": "Destino Infantil & Juvenil",
+        "isbn13": "9788408252290",
+        "pages": null
+      },
+      "genres": [
+        "romance-contemporaneo",
+        "new-adult"
+      ],
+      "tropes": [
+        "self-discovery",
+        "slow-burn"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 1,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": null,
+      "protagonists": [],
+      "setting": [],
+      "themes": [],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "isbn",
+          "isbn13": "9788408252290"
+        },
+        "sourceUrl": "https://covers.openlibrary.org/b/isbn/9788408252290-L.jpg",
+        "credited": "Open Library Covers",
+        "sizes": {
+          "240": "assets/covers/generated/el-mapa-de-los-anhelos-240.webp",
+          "480": "assets/covers/generated/el-mapa-de-los-anhelos-480.webp",
+          "960": "assets/covers/generated/el-mapa-de-los-anhelos-960.webp"
+        },
+        "width": 357,
+        "height": 500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "isbn/spice/genres/tropes",
+          "type": "user"
+        },
+        {
+          "field": "publisher/year",
+          "type": "web",
+          "url": "https://openlibrary.org/isbn/9788408252290",
+          "verifiedAt": "2026-09-25"
+        }
+      ],
+      "verify": [
+        "synopsis",
+        "year",
+        "publisher",
+        "pages",
+        "series",
+        "hea",
+        "door",
+        "cw",
+        "protagonists",
+        "cover"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "el-tiempo-que-tuvimos",
+      "title": "El tiempo que tuvimos",
+      "author": "cherry-chic",
+      "coAuthors": [],
+      "status": "published",
+      "series": null,
+      "publication": {
+        "year": null,
+        "publisher": null,
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "romance-contemporaneo"
+      ],
+      "tropes": [
+        "friends-to-lovers",
+        "second-chance"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 2,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": null,
+      "protagonists": [],
+      "setting": [],
+      "themes": [],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "isbn",
+          "isbn13": "9788418045615"
+        },
+        "sourceUrl": "https://covers.openlibrary.org/b/isbn/9788418045615-L.jpg",
+        "credited": "Open Library Covers"
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "isbn/spice/genres/tropes",
+          "type": "user",
+          "note": "El ISBN facilitado no era válido. Se conserva el que se usó para la portada como referencia, pendiente de confirmar."
+        }
+      ],
+      "verify": [
+        "isbn13",
+        "synopsis",
+        "year",
+        "publisher",
+        "pages",
+        "series",
+        "hea",
+        "door",
+        "cw",
+        "protagonists",
+        "cover"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "treinta-razones-para-perder-la-cabeza",
+      "title": "Treinta razones para perder la cabeza",
+      "author": "noe-casado",
+      "coAuthors": [],
+      "status": "published",
+      "series": null,
+      "publication": {
+        "year": 2015,
+        "publisher": "Titania",
+        "isbn13": "9788492916894",
+        "pages": null
+      },
+      "genres": [
+        "spicy",
+        "romance-erotico",
+        "romance-contemporaneo"
+      ],
+      "tropes": [
+        "friends-to-lovers",
+        "tension"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 5,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": null,
+      "protagonists": [],
+      "setting": [],
+      "themes": [],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "isbn",
+          "isbn13": "9788492916894"
+        },
+        "sourceUrl": "https://covers.openlibrary.org/b/isbn/9788492916894-L.jpg",
+        "credited": "Open Library Covers",
+        "sizes": {
+          "240": "assets/covers/generated/treinta-razones-para-perder-la-cabeza-240.webp",
+          "480": "assets/covers/generated/treinta-razones-para-perder-la-cabeza-480.webp",
+          "960": "assets/covers/generated/treinta-razones-para-perder-la-cabeza-960.webp"
+        },
+        "width": 334,
+        "height": 500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "isbn/spice/genres/tropes",
+          "type": "user"
+        },
+        {
+          "field": "publisher/year",
+          "type": "web",
+          "url": "https://openlibrary.org/isbn/9788492916894",
+          "verifiedAt": "2026-09-25"
+        }
+      ],
+      "verify": [
+        "synopsis",
+        "year",
+        "publisher",
+        "pages",
+        "series",
+        "hea",
+        "door",
+        "cw",
+        "protagonists",
+        "cover"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "fuego-y-cenizas",
+      "title": "Fuego y cenizas",
+      "author": "victoria-vilchez",
+      "coAuthors": [],
+      "status": "published",
+      "series": null,
+      "publication": {
+        "year": 2022,
+        "publisher": "Puck",
+        "isbn13": "9788417854232",
+        "pages": null
+      },
+      "genres": [
+        "paranormal",
+        "romantasy"
+      ],
+      "tropes": [
+        "witches",
+        "forbidden-attraction"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 3,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": null,
+      "protagonists": [],
+      "setting": [],
+      "themes": [],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "isbn",
+          "isbn13": "9788417854232"
+        },
+        "sourceUrl": "https://covers.openlibrary.org/b/isbn/9788417854232-L.jpg",
+        "credited": "Open Library Covers",
+        "sizes": {
+          "240": "assets/covers/generated/fuego-y-cenizas-240.webp",
+          "480": "assets/covers/generated/fuego-y-cenizas-480.webp",
+          "960": "assets/covers/generated/fuego-y-cenizas-960.webp"
+        },
+        "width": 317,
+        "height": 500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "isbn/spice/genres/tropes",
+          "type": "user"
+        },
+        {
+          "field": "publisher/year",
+          "type": "web",
+          "url": "https://openlibrary.org/isbn/9788417854232",
+          "verifiedAt": "2026-09-25"
+        }
+      ],
+      "verify": [
+        "synopsis",
+        "year",
+        "publisher",
+        "pages",
+        "series",
+        "hea",
+        "door",
+        "cw",
+        "protagonists",
+        "cover"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "el-desafio-de-la-bestia",
+      "title": "El desafío de la bestia",
+      "author": "kate-danon",
+      "coAuthors": [],
+      "status": "published",
+      "series": null,
+      "publication": {
+        "year": null,
+        "publisher": null,
+        "isbn13": "9788418045127",
+        "pages": null
+      },
+      "genres": [
+        "paranormal",
+        "romantasy"
+      ],
+      "tropes": [
+        "historical-fantasy",
+        "arranged-marriage"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": 3,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "user",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": null,
+      "protagonists": [],
+      "setting": [],
+      "themes": [],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "isbn",
+          "isbn13": "9788418045127"
+        },
+        "sourceUrl": "https://covers.openlibrary.org/b/isbn/9788418045127-L.jpg",
+        "credited": "Open Library Covers"
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "isbn/spice/genres/tropes",
+          "type": "user"
+        }
+      ],
+      "verify": [
+        "synopsis",
+        "year",
+        "publisher",
+        "pages",
+        "series",
+        "hea",
+        "door",
+        "cw",
+        "protagonists",
+        "cover"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "cambiar-el-juego",
+      "title": "Cambiar el juego",
+      "author": "rachel-reid",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Game Changers",
+        "order": 1
+      },
+      "publication": {
+        "year": 2026,
+        "publisher": "Montena",
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "new-adult",
+        "romance-juvenil"
+      ],
+      "tropes": [
+        "sport-romance",
+        "enemies-to-lovers"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Empieza aquí la apasionada relación secreta entre Scott y Kip. Hasta ahora han estado en lados opuestos del campo, pero cuando sus dos mundos choquen, nada volverá a ser lo mismo. Saga de la que sale la serie de televisión Más que rivales.",
+      "protagonists": [
+        "Scott",
+        "Kip"
+      ],
+      "setting": [
+        "hockey sobre hielo",
+        "Canadá"
+      ],
+      "themes": [
+        "deportes de hielo",
+        "relación prohibida",
+        "LGBTBI+"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "search",
+          "title": "Cambiar el juego",
+          "author": "Rachel Reid"
+        },
+        "sourceUrl": null,
+        "credited": null
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "series/publisher/year",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/"
+        },
+        {
+          "field": "synopsis",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/"
+        }
+      ],
+      "verify": [
+        "isbn13",
+        "pages",
+        "spice",
+        "door",
+        "hea",
+        "cw",
+        "synopsis"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "mas-que-rivales",
+      "title": "Más que rivales",
+      "author": "rachel-reid",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Game Changers",
+        "order": 2
+      },
+      "publication": {
+        "year": 2026,
+        "publisher": "Montena",
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "new-adult",
+        "romance-juvenil"
+      ],
+      "tropes": [
+        "sport-romance",
+        "enemies-to-lovers"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Enemigos y amantes. Una historia apasionante y emotiva de amor, rivalidad e identidad, en la saga de hockey que ha dado lugar a la serie de televisión de HBO Max y Movistar Plus+.",
+      "protagonists": [
+        "Shane Hollander",
+        "Ilya Rozanov"
+      ],
+      "setting": [
+        "hockey sobre hielo",
+        "Canadá"
+      ],
+      "themes": [
+        "deportes de hielo",
+        "rivalidad",
+        "LGBTBI+"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "search",
+          "title": "Más que rivales",
+          "author": "Rachel Reid"
+        },
+        "sourceUrl": null,
+        "credited": null
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "series/publisher/year",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/"
+        },
+        {
+          "field": "synopsis/adaptacion",
+          "type": "web",
+          "url": "https://www.movistarplus.es/comunicacion/notas-de-prensa/nueva-promo-mas-que-rivales-la-esperada-serie-sobre-la-relacion-prohibida-entre-dos-jugadores-de-hockey-disponible-en-movistar-plus/"
+        }
+      ],
+      "verify": [
+        "isbn13",
+        "pages",
+        "spice",
+        "door",
+        "hea",
+        "cw",
+        "synopsis"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "alas-de-sangre",
+      "title": "Alas de sangre",
+      "author": "rebecca-yarros",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Empíreo",
+        "order": 1
+      },
+      "publication": {
+        "year": 2023,
+        "publisher": "Planeta",
+        "isbn13": "9788408279990",
+        "pages": 736
+      },
+      "genres": [
+        "romantasy",
+        "fantasia"
+      ],
+      "tropes": [
+        "academy"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": null,
+      "protagonists": [],
+      "setting": [],
+      "themes": [
+        "magia",
+        "guerra"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "isbn",
+          "isbn13": "9788408279990"
+        },
+        "sourceUrl": "https://covers.openlibrary.org/b/isbn/9788408279990-L.jpg",
+        "credited": "Open Library Covers",
+        "sizes": {
+          "240": "assets/covers/generated/alas-de-sangre-240.webp",
+          "480": "assets/covers/generated/alas-de-sangre-480.webp",
+          "960": "assets/covers/generated/alas-de-sangre-960.webp"
+        },
+        "width": 326,
+        "height": 500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "publication/isbn/pages/series",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/"
+        },
+        {
+          "field": "translation",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/",
+          "note": "Traducción de Graciela Romero Saldaña"
+        }
+      ],
+      "verify": [
+        "synopsis",
+        "spice",
+        "door",
+        "hea",
+        "cw",
+        "tropes",
+        "protagonists",
+        "setting"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "binding-13",
+      "title": "Binding 13",
+      "author": "chloe-walsh",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Los chicos de Tommen",
+        "order": 1
+      },
+      "publication": {
+        "year": 2024,
+        "publisher": "Montena",
+        "isbn13": "9788419357373",
+        "pages": 656
+      },
+      "genres": [
+        "new-adult",
+        "romance-juvenil"
+      ],
+      "tropes": [
+        "sport-romance",
+        "academy",
+        "bully-to-lovers"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [
+        "acoso-escolar"
+      ],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Nunca habrás sentido con tanta intensidad el poder del primer amor como en este romance deportivo. Hasta ahora han permanecido en lados opuestos del campo, pero cuando sus dos mundos choquen, nada volverá a ser lo mismo. Johnny Kavanagh lo tiene todo a su favor. Ni siquiera la tímida chica nueva del Instituto Tommen, la de los ojos tristes y los moratones escondidos, que llega a mitad del año escolar rezando por un nuevo comienzo.",
+      "protagonists": [
+        "Johnny Kavanagh",
+        "Shannon Lynch"
+      ],
+      "setting": [
+        "Irlanda",
+        "instituto Tommen"
+      ],
+      "themes": [
+        "primer amor",
+        "acoso escolar",
+        "rugby"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "isbn",
+          "isbn13": "9788419357373"
+        },
+        "sourceUrl": "https://covers.openlibrary.org/b/isbn/9788419357373-L.jpg",
+        "credited": "Open Library Covers",
+        "sizes": {
+          "240": "assets/covers/generated/binding-13-240.webp",
+          "480": "assets/covers/generated/binding-13-480.webp",
+          "960": "assets/covers/generated/binding-13-960.webp"
+        },
+        "width": 333,
+        "height": 500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "publication/isbn/pages/series/tropes",
+          "type": "web",
+          "url": "https://www.casadellibro.com/libro-keeping-13-los-chicos-de-tommen-2/9788419746993/14452268",
+          "note": "Misma saga y mismo formato; ficha de la editorial Montena"
+        },
+        {
+          "field": "synopsis",
+          "type": "web",
+          "url": "https://www.machadolibros.com/libro/binding-13-los-chicos-de-tommen-1_649753"
+        }
+      ],
+      "verify": [
+        "spice",
+        "door",
+        "hea",
+        "cw",
+        "synopsis"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "keeping-13",
+      "title": "Keeping 13",
+      "author": "chloe-walsh",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Los chicos de Tommen",
+        "order": 2
+      },
+      "publication": {
+        "year": 2024,
+        "publisher": "Montena",
+        "isbn13": "9788419746993",
+        "pages": 704
+      },
+      "genres": [
+        "new-adult",
+        "romance-juvenil"
+      ],
+      "tropes": [
+        "sport-romance",
+        "academy"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "La secuela de Binding 13, el romance deportivo que ha encandilado a TikTok. Enamorarse fue fácil. Lo que viene después es el verdadero desafío: tras una lesion devastadora, Johnny Kavanagh se aferra a sus sueños mientras Shannon sigue guardando secretos.",
+      "protagonists": [
+        "Johnny Kavanagh",
+        "Shannon Lynch"
+      ],
+      "setting": [
+        "Irlanda",
+        "instituto Tommen"
+      ],
+      "themes": [
+        "deporte",
+        "secretos",
+        "primer amor"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "isbn",
+          "isbn13": "9788419746993"
+        },
+        "sourceUrl": "https://covers.openlibrary.org/b/isbn/9788419746993-L.jpg",
+        "credited": "Open Library Covers",
+        "sizes": {
+          "240": "assets/covers/generated/keeping-13-240.webp",
+          "480": "assets/covers/generated/keeping-13-480.webp",
+          "960": "assets/covers/generated/keeping-13-960.webp"
+        },
+        "width": 333,
+        "height": 500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "publication/isbn/pages/series/genres",
+          "type": "web",
+          "url": "https://www.casadellibro.com/libro-keeping-13-los-chicos-de-tommen-2/9788419746993/14452268"
+        },
+        {
+          "field": "translation",
+          "type": "web",
+          "url": "https://www.casadellibro.com/libro-keeping-13-los-chicos-de-tommen-2/9788419746993/14452268",
+          "note": "Traducción de Lorena Castell García"
+        }
+      ],
+      "verify": [
+        "spice",
+        "door",
+        "hea",
+        "cw",
+        "synopsis"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "si-fueramos-eternos",
+      "title": "Si fuéramos eternos",
+      "author": "emma-gil",
+      "coAuthors": [],
+      "status": "published",
+      "series": null,
+      "publication": {
+        "year": 2026,
+        "publisher": "Ediciones Martínez Roca",
+        "isbn13": "9788427054622",
+        "pages": 360
+      },
+      "genres": [
+        "new-adult",
+        "romance-juvenil",
+        "romance-contemporaneo"
+      ],
+      "tropes": [
+        "enemies-to-lovers",
+        "forbidden-love",
+        "second-chance",
+        "emotional-healing"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "closed-door",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Un clean romance sobre amistad, promesas y el valor de volver a empezar. Maddie siempre se ha sentido invisible: entre los pasillos del instituto, las expectativas de su padre y sus propias inseguridades, solo encuentra refugio en su amigo Aaron. Cuando él se aleja sin dar explicaciones, deja atrás unas cartas y una promesa rota. Meses después, el destino vuelve a cruzarlos.",
+      "protagonists": [
+        "Maddie",
+        "Aaron"
+      ],
+      "setting": [
+        "instituto"
+      ],
+      "themes": [
+        "amistad",
+        "promesas rotas",
+        "volver a empezar"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "isbn",
+          "isbn13": "9788427054622"
+        },
+        "sourceUrl": null,
+        "credited": null
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "publication/isbn/pages/series",
+          "type": "web",
+          "url": "https://www.casadellibro.com/libro-si-fueramos-eternos/9788427054622/17802003"
+        },
+        {
+          "field": "synopsis/tropes",
+          "type": "web",
+          "url": "https://www.casadellibro.com/libro-si-fueramos-eternos/9788427054622/17802003"
+        },
+        {
+          "field": "door",
+          "type": "web",
+          "url": "https://www.casadellibro.com/libro-si-fueramos-eternos/9788427054622/17802003",
+          "note": "Declarado clean romance por la editorial"
+        }
+      ],
+      "verify": [
+        "hea",
+        "cw",
+        "synopsis"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "el-cazador",
+      "title": "El cazador",
+      "author": "runyx",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Dark Verse",
+        "order": 1
+      },
+      "publication": {
+        "year": 2024,
+        "publisher": "Ediciones B",
+        "isbn13": "9788466679022",
+        "pages": 416
+      },
+      "genres": [
+        "dark-romance",
+        "romance-erotico",
+        "spicy"
+      ],
+      "tropes": [
+        "mafia-romance",
+        "enemies-to-lovers",
+        "forced-proximity",
+        "morally-grey"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [
+        "violencia-mafia",
+        "crimen",
+        "violencia-sexual"
+      ],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Tristan Caine es una anomalía en los bajos fondos de la mafia: el único miembro de los Tenebrae que no pertenece a la familia. Sus habilidades no tienen igual, su moralidad es más que cuestionable y sus motivaciones son todo un enigma. Morana Vitalio es la hija de la familia rival, capaz de hacer con un ordenador lo que Tristan con una pistola. Cuando un misterio de hace más de veinte años sale a la luz, Morana se infiltra en la casa de Caine dispuesta a matarlo, aunque ignora los lazos que los unen.",
+      "protagonists": [
+        "Tristan Caine",
+        "Morana Vitalio"
+      ],
+      "setting": [
+        "mafia",
+        "bajos fondos"
+      ],
+      "themes": [
+        "odio y deseo",
+        "pasado compartido",
+        "poder"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "isbn",
+          "isbn13": "9788466679022"
+        },
+        "sourceUrl": null,
+        "credited": null
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "publication/isbn/pages/series",
+          "type": "web",
+          "url": "https://www.agapea.com/RuNyx/El-cazador-Dark-Verse-1--9788466679022-i.htm"
+        },
+        {
+          "field": "synopsis",
+          "type": "web",
+          "url": "https://www.casadellibro.com/libro-el-cazador-dark-verse-1/9788466679022/15938876"
+        },
+        {
+          "field": "translation",
+          "type": "web",
+          "url": "https://www.casadellibro.com/libro-el-cazador-dark-verse-1/9788466679022/15938876",
+          "note": "Traducción de Ana Isabel Domínguez Palomo y otros"
+        }
+      ],
+      "verify": [
+        "spice",
+        "door",
+        "hea",
+        "synopsis"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "la-tormenta",
+      "title": "La tormenta",
+      "author": "runyx",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Dark Verse",
+        "order": 2
+      },
+      "publication": {
+        "year": 2026,
+        "publisher": "Ediciones B",
+        "isbn13": "9791387652562",
+        "pages": null
+      },
+      "genres": [
+        "dark-romance",
+        "romance-erotico",
+        "spicy"
+      ],
+      "tropes": [
+        "mafia-romance",
+        "enemies-to-lovers",
+        "slow-burn"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [
+        "violencia-mafia",
+        "crimen"
+      ],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Tristan Caine, el Cazador, no estaba preparado para la llegada de Morana Vitalio. Tras romper una promesa a la que llevaba años aferrándose, la única certeza que tiene es que la vida de Morana aún le pertenece. Para ella, la línea entre enemigos y aliados cada vez le parece más difusa.",
+      "protagonists": [
+        "Tristan Caine",
+        "Morana Vitalio"
+      ],
+      "setting": [
+        "mafia",
+        "bajos fondos"
+      ],
+      "themes": [
+        "promesas rotas",
+        "enemigos que se seducen"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "isbn",
+          "isbn13": "9791387652562"
+        },
+        "sourceUrl": null,
+        "credited": null
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "publication/isbn/series",
+          "type": "web",
+          "url": "https://www.cartemverso.com/es/libros/la-tormenta-dark-verse-2_0010570506"
+        },
+        {
+          "field": "synopsis",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/module/penguinlibros/productosautor?id=972539"
+        }
+      ],
+      "verify": [
+        "spice",
+        "door",
+        "hea",
+        "pages",
+        "cw"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "el-emperador",
+      "title": "El emperador",
+      "author": "runyx",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Dark Verse",
+        "order": 3
+      },
+      "publication": {
+        "year": null,
+        "publisher": "Ediciones B",
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "dark-romance",
+        "romance-erotico"
+      ],
+      "tropes": [
+        "mafia-romance",
+        "obsession"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [
+        "violencia-mafia"
+      ],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": null,
+      "protagonists": [],
+      "setting": [
+        "mafia"
+      ],
+      "themes": [],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "search",
+          "title": "El emperador",
+          "author": "RuNyx"
+        },
+        "sourceUrl": null,
+        "credited": null
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "series/publisher",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/module/penguinlibros/productosautor?id=972539"
+        }
+      ],
+      "verify": [
+        "isbn13",
+        "year",
+        "pages",
+        "synopsis",
+        "spice",
+        "door",
+        "hea",
+        "cw"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "el-vencedor",
+      "title": "El vencedor",
+      "author": "runyx",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Dark Verse",
+        "order": 4
+      },
+      "publication": {
+        "year": null,
+        "publisher": "Ediciones B",
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "dark-romance",
+        "romance-erotico"
+      ],
+      "tropes": [
+        "mafia-romance",
+        "obsession"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [
+        "violencia-mafia"
+      ],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": null,
+      "protagonists": [],
+      "setting": [
+        "mafia"
+      ],
+      "themes": [],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "search",
+          "title": "El vencedor",
+          "author": "RuNyx"
+        },
+        "sourceUrl": null,
+        "credited": null
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "series/publisher",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/module/penguinlibros/productosautor?id=972539"
+        }
+      ],
+      "verify": [
+        "isbn13",
+        "year",
+        "pages",
+        "synopsis",
+        "spice",
+        "door",
+        "hea",
+        "cw"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "la-sombra",
+      "title": "La sombra",
+      "author": "runyx",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Dark Verse",
+        "order": 5
+      },
+      "publication": {
+        "year": null,
+        "publisher": "Ediciones B",
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "dark-romance",
+        "romance-erotico"
+      ],
+      "tropes": [
+        "mafia-romance",
+        "obsession"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [
+        "violencia-mafia"
+      ],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": null,
+      "protagonists": [],
+      "setting": [
+        "mafia"
+      ],
+      "themes": [],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "search",
+          "title": "La sombra",
+          "author": "RuNyx"
+        },
+        "sourceUrl": null,
+        "credited": null
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "series/publisher",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/module/penguinlibros/productosautor?id=972539"
+        }
+      ],
+      "verify": [
+        "isbn13",
+        "year",
+        "pages",
+        "synopsis",
+        "spice",
+        "door",
+        "hea",
+        "cw"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "el-sindicato",
+      "title": "El sindicato",
+      "author": "runyx",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "Dark Verse",
+        "order": 6
+      },
+      "publication": {
+        "year": null,
+        "publisher": "Ediciones B",
+        "isbn13": null,
+        "pages": null
+      },
+      "genres": [
+        "dark-romance",
+        "romance-erotico"
+      ],
+      "tropes": [
+        "mafia-romance",
+        "obsession"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [
+        "violencia-mafia"
+      ],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": null,
+      "protagonists": [],
+      "setting": [
+        "mafia"
+      ],
+      "themes": [],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "search",
+          "title": "El sindicato",
+          "author": "RuNyx"
+        },
+        "sourceUrl": null,
+        "credited": null
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "series/publisher",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/module/penguinlibros/productosautor?id=972539"
+        }
+      ],
+      "verify": [
+        "isbn13",
+        "year",
+        "pages",
+        "synopsis",
+        "spice",
+        "door",
+        "hea",
+        "cw"
+      ],
+      "updatedAt": "2026-09-25"
+    },
+    {
+      "id": "sintomas-de-locura",
+      "title": "Síntomas de locura",
+      "author": "mimmi-kass",
+      "coAuthors": [],
+      "status": "published",
+      "series": {
+        "name": "De carne y hueso",
+        "order": 1
+      },
+      "publication": {
+        "year": 2022,
+        "publisher": "Esencia",
+        "isbn13": "9788408254843",
+        "pages": 562
+      },
+      "genres": [
+        "romance-erotico",
+        "spicy",
+        "new-adult"
+      ],
+      "tropes": [
+        "emotional-healing",
+        "friends-to-lovers"
+      ],
+      "hea": "UNKNOWN",
+      "cw": [
+        "violencia-sexual"
+      ],
+      "spice": {
+        "level": null,
+        "of": 5,
+        "door": "UNKNOWN",
+        "source": "unknown",
+        "votes": 0,
+        "mean": null,
+        "conflict": false
+      },
+      "synopsis": "Martina es brillante, aunque ella se empeñe en ocultar su luz. Expresiva y espontánea, no sabe canalizar sus sentimientos, y su carácter arrollador la hace parecer cruel cuando no es más que un mecanismo de defensa. Magnus es más sosegado y parece observarlo todo desde la segunda fila. El núcleo duro de amigos de la infancia, la Facultad de Ciencias de la Salud y una promesa que salta por los aires marcan el inicio de la etapa universitaria de ambos. Aquí empieza el camino de dos hermanos en primero de carrera, despiertan a la vida, al sexo y al amor.",
+      "protagonists": [
+        "Martina",
+        "Magnus"
+      ],
+      "setting": [
+        "universidad",
+        "facultad de ciencias de la salud"
+      ],
+      "themes": [
+        "crecimiento",
+        "primeras veces",
+        "amistad"
+      ],
+      "cover": {
+        "src": null,
+        "from": {
+          "type": "isbn",
+          "isbn13": "9788408254843"
+        },
+        "sourceUrl": "https://covers.openlibrary.org/b/isbn/9788408254843-L.jpg",
+        "credited": "Open Library Covers",
+        "sizes": {
+          "240": "assets/covers/generated/sintomas-de-locura-240.webp",
+          "480": "assets/covers/generated/sintomas-de-locura-480.webp",
+          "960": "assets/covers/generated/sintomas-de-locura-960.webp"
+        },
+        "width": 335,
+        "height": 500
+      },
+      "buy": [],
+      "sources": [
+        {
+          "field": "publication/isbn/pages/series",
+          "type": "web",
+          "url": "https://www.libreriasnobel.es/cat/libros/sintomas-de-locura-de-carne-y-hueso-1_0010326038"
+        },
+        {
+          "field": "synopsis",
+          "type": "web",
+          "url": "https://www.buscalibre.es/libro-sintomas-de-locura-de-carne-y-hueso-1/9788408254843/p/53956903"
+        }
+      ],
+      "verify": [
+        "spice",
+        "door",
+        "hea",
+        "cw",
+        "synopsis"
+      ],
+      "updatedAt": "2026-09-25"
+    }
+  ]
+}

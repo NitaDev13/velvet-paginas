@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aquí no hay nada | Velvet Páginas</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#100c12">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    background: #100c12;
+    background-image: radial-gradient(circle at 70% 20%, rgba(126,34,78,.28), transparent 24rem), linear-gradient(135deg,#100c12,#181119 50%,#0e0c12);
+    color: #f5f5f4; text-align: center; padding: 2rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .wrap { max-width: 30rem; }
+  h1 { font-family: Georgia, serif; font-size: 3rem; line-height: 1; margin: 0 0 .75rem; }
+  h1 em { color: #fb7185; font-style: normal; }
+  p { color: #a8a29e; line-height: 1.7; margin: 0 0 1.5rem; }
+  a {
+    display: inline-block; padding: .8rem 1.4rem; border-radius: 9999px;
+    background: #c82f5b; color: #fff; text-decoration: none; font-size: .9rem;
+    margin: 0 .3rem;
+  }
+  a.ghost { background: transparent; border: 1px solid rgba(255,255,255,.2); color: #d6d3d1; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <p style="letter-spacing:.3em;font-size:.7rem;text-transform:uppercase;color:#d9b878">Velvet Páginas</p>
+    <h1>Aquí no hay <em>nada</em></h1>
+    <p>Esa página no existe, o la movimos. Si venías buscando un libro, mira el catálogo: está casi entero.</p>
+    <a href="/">Portada</a>
+    <a href="/libros/" class="ghost">Todos los libros</a>
+  </div>
+  <script>
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(function () {});
+  </script>
+</body>
+</html>

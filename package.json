@@ -1,0 +1,51 @@
+{
+  "name": "velvet-pages",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Velvet Páginas: biblioteca de romance, spicy y romantasy. Generador estatico propio, sin frameworks.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node tools/validate.mjs",
+    "covers": "node tools/covers.mjs",
+    "brand": "node tools/brand.mjs",
+    "og": "node tools/og.mjs",
+    "build": "npm run validate && npm run build:css && node tools/build.mjs && node tools/check-links.mjs && node tools/comprueba-comentarios-publicados.mjs && node tools/comprueba-comision.mjs && node tools/revisar-promesas.mjs && node tools/prueba-filtros.mjs && node tools/prueba-votos.mjs",
+    "build:css": "tailwindcss -i src/styles.css -o .cache/styles.css --minify",
+    "watch:css": "tailwindcss -i src/styles.css -o .cache/styles.css --watch",
+    "dev": "npm run build && npx --yes serve dist -l 4321",
+    "sync": "node tools/sync-supabase.mjs",
+    "add-cover": "node tools/add-cover.mjs",
+    "seed": "node tools/seed.mjs",
+    "consenso": "node tools/consenso.mjs",
+    "consenso:simular": "node tools/consenso.mjs --simular",
+    "verificar-isbn": "node tools/verificar-isbn.mjs",
+    "marcar-ku": "node tools/marcar-ku.mjs",
+    "barrer": "node tools/barrer.mjs",
+    "reparar": "node tools/reparar.mjs",
+    "enlaces-amazon": "node tools/enlaces-amazon.mjs",
+    "comprobar-enlaces": "node tools/comprobar-enlaces.mjs",
+    "limpiar-enlaces": "node tools/quitar-enlaces-inventados.mjs",
+    "revisar-promesas": "node tools/revisar-promesas.mjs",
+    "comentarios": "node tools/comprueba-comentarios-publicados.mjs",
+    "probar-filtros": "node tools/prueba-filtros.mjs",
+    "probar-votos": "node tools/prueba-votos.mjs",
+    "ver-comentarios": "node tools/ver-comentarios.mjs",
+    "borrar-comentarios": "node tools/borrar-comentarios.mjs",
+    "revisa-contacto": "node tools/revisa-contacto.mjs",
+    "comision": "node tools/comprueba-comision.mjs",
+    "probar-worker": "node --experimental-vm-modules tools/prueba-worker.mjs",
+    "probar-worker-vivo": "node tools/probar-worker-vivo.mjs",
+    "sql-borrar": "node tools/sql-borrar-comentarios.mjs",
+    "pon-hea": "node tools/pon-hea.mjs",
+    "pon-spicy": "node tools/pon-spicy.mjs",
+    "pon-gloss": "node tools/pon-gloss.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "sharp": "^0.34.2",
+    "tailwindcss": "^4.1.11"
+  }
+}

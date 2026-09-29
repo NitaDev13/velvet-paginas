@@ -1,0 +1,251 @@
+@import "tailwindcss";
+
+/* Tailwind solo debe escanear estos ficheros. Las clases viven en plantillas
+   generadas y en el JS del cliente, no en HTML estático. */
+@source "../tools/build.mjs";
+@source "../src/app.js";
+@source "../site";
+@source "../data";
+
+@theme {
+  --color-ink: #100c12;
+  --color-ink-2: #171118;
+  --color-ink-3: #1e1420;
+  --color-paper: #f7f1f0;
+  --color-gold: #d9b878;
+  --color-gold-soft: #b8965a;
+
+  --color-velvet-50: #fff1f5;
+  --color-velvet-200: #fbcfe0;
+  --color-velvet-300: #fda4c1;
+  --color-velvet-400: #fb7185;
+  --color-velvet-500: #e5486e;
+  --color-velvet-600: #c82f5b;
+  --color-velvet-700: #a11f48;
+  --color-velvet-800: #751d3e;
+
+  --font-display: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-cover: 0 18px 30px -15px rgb(0 0 0 / 0.9);
+  --shadow-lift: 0 24px 48px -24px rgb(0 0 0 / 0.85);
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    background-color: var(--color-ink);
+    background-image:
+      radial-gradient(circle at 84% 4%, rgb(126 34 78 / 0.25), transparent 27rem),
+      linear-gradient(135deg, #100c12 0%, #181119 48%, #0e0c12 100%);
+    background-attachment: fixed;
+  }
+  ::selection {
+    background-color: var(--color-velvet-600);
+    color: #fff;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-velvet-400);
+    outline-offset: 3px;
+  }
+  input[type="range"] {
+    accent-color: var(--color-velvet-500);
+  }
+  /* Las portadas: proporción fija y contain, para que un JPEG más alto que otro
+     no descuadre la rejilla. */
+  .cover {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: contain;
+    background: linear-gradient(145deg, #351522, #0d0a10);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@layer components {
+  .grain {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.055'/%3E%3C/svg%3E");
+  }
+
+  .card {
+    transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: rgb(229 72 110 / 0.55);
+    background: rgb(255 255 255 / 0.07);
+  }
+  .card:focus-within {
+    border-color: rgb(229 72 110 / 0.55);
+  }
+
+  .chip {
+    border: 1px solid rgb(255 255 255 / 0.12);
+    background: rgb(255 255 255 / 0.05);
+  }
+  .chip-on {
+    border-color: var(--color-velvet-500);
+    background: rgb(200 47 91 / 0.2);
+    color: var(--color-velvet-300);
+  }
+
+  /* Etiqueta de dos niveles: la frase en castellano manda y el término inglés
+     queda debajo, más pequeño y más apagado. Se muestra siempre, sin depender
+     de que alguien pase el ratón por encima. */
+  .tag2 {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.1rem;
+    border: 1px solid rgb(255 255 255 / 0.12);
+    background: rgb(255 255 255 / 0.05);
+    border-radius: 0.75rem;
+    padding: 0.4rem 0.65rem;
+    text-align: left;
+    text-decoration: none;
+    transition: border-color 0.2s ease, background 0.2s ease;
+  }
+  .tag2:hover {
+    border-color: var(--color-velvet-500);
+    background: rgb(255 255 255 / 0.09);
+  }
+  .tag2-plain {
+    font-size: 0.8rem;
+    line-height: 1.2;
+    color: #e7e5e4;
+  }
+  .tag2-term {
+    font-size: 0.6rem;
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+    color: #78716c;
+    text-transform: lowercase;
+  }
+  .tag2-sm .tag2-plain {
+    font-size: 0.68rem;
+  }
+  .tag2-sm .tag2-term {
+    font-size: 0.55rem;
+  }
+  .tag2-on {
+    border-color: var(--color-velvet-500);
+    background: rgb(200 47 91 / 0.2);
+  }
+  .tag2-on .tag2-plain {
+    color: var(--color-velvet-300);
+  }
+
+  .btn {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 9999px;
+    padding-inline: 1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  }
+  .btn-primary {
+    background-color: var(--color-velvet-600);
+    color: #fff;
+  }
+  .btn-primary:hover {
+    background-color: var(--color-velvet-500);
+  }
+  .btn-ghost {
+    border: 1px solid rgb(255 255 255 / 0.18);
+  }
+  .btn-ghost:hover {
+    background: rgb(255 255 255 / 0.1);
+  }
+
+  .card-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+  }
+  .card-link:hover h3 {
+    color: var(--color-velvet-300);
+  }
+
+  .rise {
+    animation: rise 0.55s ease both;
+  }
+  .prose-vp p {
+    margin-top: 0.85rem;
+    line-height: 1.75;
+    color: rgb(214 211 209);
+  }
+  .prose-vp p:first-child {
+    margin-top: 0;
+  }
+  .prose-vp a {
+    color: var(--color-velvet-300);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .link {
+    color: var(--color-velvet-300);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .link:hover {
+    color: var(--color-velvet-200);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Contenido oculto por spoilers: oculto de verdad, no difuminado. El caso de
+   uso es justo poder leerlo en un móvil sin ir a comprobar nada. */
+[hidden],
+.spoiler-hidden {
+  display: none !important;
+}
+
+/* Velo de spoiler: se ve que hay algo debajo, pero no se lee sin pulsar. Con
+   texto plano detrás, porque un fondo semitransparente deja intuir. */
+.spoiler-veil {
+  position: relative;
+  color: transparent;
+  user-select: none;
+}
+.spoiler-veil > * {
+  color: inherit;
+}

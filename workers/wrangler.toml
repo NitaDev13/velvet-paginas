@@ -1,0 +1,55 @@
+# Configuración de la función de contacto.
+#
+# ESTE FICHERO NO ES DE LA WEB. La web es un proyecto de Pages y no lee nada de
+# aquí. Este es para el Worker del formulario, que va aparte, en la misma cuenta
+# de Cloudflare pero como proyecto independiente.
+#
+# Está en workers/ y no en la raíz a propósito. Si estuviera en la raíz,
+# Cloudflare Pages lo leería al compilar la web y se liaría: `name` aquí es el
+# nombre de un Worker, no el de la web.
+#
+#   npx wrangler login
+#   npx wrangler deploy -c workers/wrangler.toml
+#
+# QUÉ HAY EN ESTE FICHERO Y POR QUÉ
+# ----------------------------------
+#   name                 velvet-contacto. Es el nombre del proyecto en el panel.
+#                        No es el mismo que el de la web (velvetpaginas), y en la
+#                        misma cuenta de Cloudflare no se pueden repetir.
+#
+#   main                 El fichero con el código. La ruta es relativa a ESTE
+#                        fichero, por eso es solo "contacto.js" y no
+#                        "workers/contacto.js".
+#
+#   compatibility_date   Hasta qué fecha del runtime se ejecuta. Es metadata, no
+#                        un comportamiento: el fichero usa fetch, Response y poco
+#                        más, que llevan años idénticos.
+#
+# LO QUE NO ESTÁ Y POR QUÉ
+# -----------------------
+#   main_module          No está, y por eso no debe añadirse. El fichero usa
+#                        addEventListener('fetch', ...), que es la sintaxis de
+#                        service worker, no la de módulo (export default). Si se
+#                        activara main_module, Cloudflare buscaría un export y no
+#                        lo encontraría, y la función no respondería. workers/
+#                        contacto.js explica esto en su cabecera, con más detalle.
+#
+#   compatibility_flags  No hace falta nodejs_compat: el fichero no usa Buffer,
+#                        process ni ningún módulo de Node. Solo fetch, Response y
+#                        console.
+#
+#   assets               No está, y es lo importante. Un Worker con assets es un
+#                        alojamiento de ficheros estáticos: contesta 405 a los
+#                        POST y no puede enviar correos. La web es Pages; esta
+#                        función no assets.
+#
+#   vars / secrets       El correo de destino va escrito en el propio
+#                        contacto.js, no aquí. RESEND_API_KEY no está en este
+#                        fichero a propósito: se pone como secreto desde el
+#                        panel de Cloudflare, para que no quede en un fichero de
+#                        texto plano.
+# ===========================================================================
+
+name = "velvet-contacto"
+main = "contacto.js"
+compatibility_date = "2026-09-26"

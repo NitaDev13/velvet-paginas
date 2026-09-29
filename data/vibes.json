@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "2.0.0",
+  "note": "Búsquedas escritas como las escribiría una lectora. Cada vibe es un atajo con filtros preestablecidos. Todas se traducen a una URL filtrada (/vibe/<id>/) para que las búsquedas largas tengan página propia en Google.",
+  "vibes": [
+    {
+      "id": "que-acabe-bien",
+      "es": "Que acabe bien sí o sí",
+      "prompt": "Necesito algo que acabe bien. Después de la última que leí no me puedo permitir un final triste.",
+      "filters": {
+        "hea": [
+          "HEA",
+          "HFN"
+        ]
+      }
+    },
+    {
+      "id": "tension-sin-explicito",
+      "es": "Sin escenas explícitas",
+      "prompt": "Que haya tensión de la buena, pero nada gráfico. Nivel 1 o 2 y a fuego lento.",
+      "filters": {
+        "spicyMax": 2,
+        "tropes": [
+          "slow-burn"
+        ]
+      }
+    },
+    {
+      "id": "no-quiero-llorar-mucho",
+      "es": "No quiero llorar mucho",
+      "prompt": "Con tensión, pero sin que me deje con el corazón roto. Sin dark romance ni finales que duelan.",
+      "filters": {
+        "genres": [
+          "romance-contemporaneo",
+          "new-adult",
+          "romance-erotico",
+          "romance-juvenil"
+        ],
+        "genresExclude": [
+          "dark-romance",
+          "fantasia",
+          "romantasy",
+          "paranormal"
+        ],
+        "tropesExclude": [
+          "angst",
+          "morally-grey",
+          "captive",
+          "obsession",
+          "revenge",
+          "addiction"
+        ]
+      }
+    },
+    {
+      "id": "pausa-entre-dos",
+      "es": "Un libro comfort",
+      "prompt": "Final feliz, nada de dark romance, ni secretos feroces ni gente que acabe destrozada. Para terminar de buenas.",
+      "filters": {
+        "hea": [
+          "HEA"
+        ],
+        "genresExclude": [
+          "dark-romance",
+          "fantasia",
+          "romantasy",
+          "paranormal",
+          "romance-erotico"
+        ],
+        "tropesExclude": [
+          "angst",
+          "morally-grey",
+          "captive",
+          "obsession",
+          "revenge",
+          "addiction",
+          "mafia-romance",
+          "bdsm"
+        ]
+      }
+    },
+    {
+      "id": "a-marte-llamadas",
+      "es": "Tensión a fuego lento",
+      "prompt": "Slow burn puro. Que no pasa nada entre ellos hasta que ya no puedo más.",
+      "filters": {
+        "tropes": [
+          "slow-burn"
+        ]
+      }
+    },
+    {
+      "id": "el-clan-z",
+      "es": "Leer la saga entera del tirón",
+      "prompt": "Una saga completa de principio a fin, para no perderme ni un hilo.",
+      "filters": {
+        "series": [
+          "Clan Z"
+        ]
+      }
+    },
+    {
+      "id": "erotico-con-argumento",
+      "es": "Erótico",
+      "prompt": "A temperatura alta.",
+      "filters": {
+        "genres": [
+          "romance-erotico"
+        ]
+      }
+    },
+    {
+      "id": "lo-que-me-hizo-llorar",
+      "es": "Duele pero me gustó",
+      "prompt": "Personajes que llegan tarde, obsesión, cuentas pendientes. Con final feliz o sin él, me da igual mientras lo sienta.",
+      "filters": {
+        "tropes": [
+          "morally-grey",
+          "obsession",
+          "captive",
+          "angst",
+          "addiction",
+          "revenge"
+        ]
+      }
+    },
+    {
+      "id": "villain-era",
+      "es": "Quien es el villano",
+      "prompt": "El protagonista que deberías odiar y quieres igual.",
+      "filters": {
+        "tropes": [
+          "morally-grey",
+          "obsession",
+          "enemies-to-lovers"
+        ]
+      }
+    },
+    {
+      "id": "amigos-a-amantes",
+      "es": "De amigos a algo más",
+      "prompt": "Ya se conocían antes. Que el salto de amistad a amor sea el corazón del libro.",
+      "filters": {
+        "tropes": [
+          "friends-to-lovers"
+        ]
+      }
+    },
+    {
+      "id": "primera-vez-con-ella",
+      "es": "Autora que no conozco",
+      "prompt": "Sorpréndeme con alguien que no haya leído.",
+      "filters": {}
+    },
+    {
+      "id": "corto-para-una-noche",
+      "es": "Algo para leer en poco tiempo",
+      "prompt": "Lectura corta.",
+      "filters": {
+        "spicyMin": 3
+      }
+    },
+    {
+      "id": "fantasia-con-novio",
+      "es": "Fantasía con buena historia de amor",
+      "prompt": "Que el mundo mágico sirva para algo y no sea solo decoración. Y que el amor sea el eje de la trama.",
+      "filters": {
+        "genres": [
+          "romantasy",
+          "paranormal"
+        ]
+      }
+    },
+    {
+      "id": "lectura-de-vacaciones",
+      "es": "Saga para vacaciones",
+      "prompt": "Varios libros seguidos, de los que no quieres que se acaben.",
+      "filters": {
+        "tropes": [
+          "academy",
+          "bully-to-lovers",
+          "norse-mythology",
+          "mafia-romance"
+        ]
+      }
+    }
+  ]
+}

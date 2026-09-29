@@ -1,0 +1,36 @@
+{
+  "_nota": "Datos de Culpa vuestra, el cuarto libro de Culpables. Va en un JSON y no dentro del codigo porque escribir prosa en castellano dentro de un fichero de codigo ha fallado muchas veces: se pierden comillas, se cuelan comas, y una sola coma mal puesta hace que el fichero no se lea. En un JSON el problema se ve al abrirlo, y no al ejecutar algo.",
+
+  "id": "culpa-vuestra",
+  "title": "Culpa vuestra",
+  "author": "mercedes-ron",
+  "coAuthors": [],
+  "status": "published",
+  "series": { "name": "Culpables", "order": 4 },
+  "publication": { "year": 2026, "publisher": "Ediciones B", "isbn13": "9791387924515", "pages": 432 },
+  "genres": ["new-adult", "romance-contemporaneo"],
+  "tropes": ["forbidden-love"],
+  "hea": "UNKNOWN",
+  "cw": [],
+  "spice": { "level": null, "of": 5, "door": "UNKNOWN", "source": "unknown", "votes": 0, "mean": null, "conflict": false },
+  "sinopsis": "Culpa Vuestra llega después del ‘y comieron perdices’. Pero a quién queremos engañar, la historia de Nick y Noah, es más grande que cualquier final.\n\nLa llegada del pequeño Andy no ha traído solo amor infinito si no también una metamorfosis que asusta. Ha dinamitado el delicado equilibrio que sostenían a base de orgullo, deseo y cicatrices. Mientras Noah intenta reconocerse en el espejo, Nick descubre que la paternidad no sólo despierta ternura, también abre la puerta a los fantasmas del pasado, aquellos de los que lleva años intentando huir.\n\nY, cuando una acusación lo coloca contra las cuerdas, todo estalla.\n\nEn el ojo del huracán, el amor deja de ser refugio y se convierte de nuevo en campo de batalla.\n\nVuelven a encerrarse en sí mismos, a levantar muros y a olvidar que su fortaleza siempre fue el “nosotros”, porque si hay algo que se les da bien es destruirse cuando más se necesitan.\n\nSolo hay una cosa más peligrosa que Nick y Noah contra el mundo: Nick y Noah contra ellos mismos. Explosivos. Imprevisibles. Imparables.",
+  "protagonists": ["Nick", "Noah"],
+  "setting": [],
+  "themes": ["paternidad", "cuidado", "heridas antiguas"],
+  "cover": {
+    "src": null,
+    "from": { "type": "local", "path": "assets/amazon-candidatas/B0GQL2ZVZL.jpg" },
+    "sourceUrl": "https://m.media-amazon.com/images/P/B0GQL2ZVZL.01._SCLZZZZZZZ_.jpg",
+    "credited": "portada de la ficha de Amazon",
+    "sizes": null,
+    "width": null,
+    "height": null
+  },
+  "buy": [],
+  "sources": [
+    { "field": "sinopsis oficial", "type": "web", "url": "https://barnafotopress.com/2026/04/27/culpa-vuestra-el-esperado-regreso-de-mercedes-ron/" },
+    { "field": "isbn, editorial, fecha y paginas", "type": "web", "url": "https://www.buch7.de/produkt/culpa-vuestra-mercedes-ron/1065188239?ean=9791387924515" }
+  ],
+  "verify": ["spice", "door", "hea", "cw", "cover"],
+  "_nota2": "Los generos y el trope son los mismos que Culpa nuestra, que es lo que tienen los libros de esa saga. El nivel de spicy se queda vacio a proposito: nadie lo ha declarado y no se inventa."
+}
