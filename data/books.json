@@ -230,7 +230,7 @@
       "title": "Luna",
       "author": "tania-algarra",
       "coAuthors": [],
-      "status": "upcoming",
+      "status": "published",
       "series": null,
       "publication": {
         "year": null,
@@ -259,7 +259,8 @@
         "mean": null,
         "conflict": false
       },
-      "synopsis": "Territorio de lobos. Una intrusa humana. Dos hombres lobo. Y una atracción que romperá todas las reglas.\n\nPrepárate para un nuevo universo de fantasía romántica y pasión salvaje bajo la luz de la luna.",
+      "synopsis": "Huyó de una vida vacía. Acabó atrapada al otro lado de la frontera.\n\nCuando el coche de Luna se avería en mitad de una tormenta, cree que su peor problema es haberse perdido en un bosque sin cobertura. Se equivoca. Ha cruzado los límites de un territorio oculto al mundo humano, gobernado por una manada que no perdona a los intrusos.\n\nAllí la encuentran ellos: Kaelen, el Alfa de ojos rojos, frío e inapelable; y Darek, su Beta de mirada azul tormenta, tan insolente como letal.\n\nLa ley del clan exige que cualquier forastero pase a las celdas comunes. Pero contra todo pronóstico, ninguno de los dos está dispuesto a entregarla. Para el Consejo de ancianos es un capricho peligroso, así que les imponen una condición: si quieren quedarse con la humana, deberán compartir una cabaña aislada en el límite norte. Los ancianos esperan que la convivencia los destroce desde dentro.",
+      "synopsisLead": "Huyó de una vida vacía. Acabó atrapada al otro lado de la frontera.",
       "protagonists": [],
       "setting": [],
       "themes": [],
@@ -267,7 +268,7 @@
         "src": null,
         "from": {
           "type": "local",
-          "path": "assets/covers/Portada_definitivasi.png"
+          "path": "assets/covers/PortadaE.jpg"
         },
         "sourceUrl": null,
         "credited": "portada aportada al proyecto",
@@ -276,10 +277,15 @@
           "480": "assets/covers/generated/luna-480.webp",
           "960": "assets/covers/generated/luna-960.webp"
         },
-        "width": 1024,
-        "height": 1536
+        "width": 4096,
+        "height": 6144
       },
-      "buy": [],
+      "buy": [
+        {
+          "label": "Buscar en Amazon",
+          "url": "https://www.amazon.es/dp/B0HQNRZ3GS"
+        }
+      ],
       "sources": [
         {
           "field": "cover",
@@ -1769,7 +1775,7 @@
         "mean": null,
         "conflict": false
       },
-      "synopsis": null,
+      "synopsis": "Liam, un youtuber desencantado tras una relación falsa que salió mal, conoce a Maia, que vive marcada por un accidente y visita cada día a una persona hospitalizada. Un encuentro caótico los acerca mientras ambos intentan afrontar sus heridas.",
       "protagonists": [],
       "setting": [],
       "themes": [],
@@ -1847,7 +1853,7 @@
         "mean": null,
         "conflict": false
       },
-      "synopsis": null,
+      "synopsis": "Dante Maroni, heredero de Tenebrae, se infiltra en el Sindicato para investigar los secuestros de menores. La pesquisa lo conduce hasta Amara Rossi y una amenaza capaz de alterar el equilibrio del mundo criminal.",
       "protagonists": [],
       "setting": [],
       "themes": [],
@@ -1883,10 +1889,14 @@
         {
           "field": "isbn descartado: 9788408252276 corresponde a «Ya no necesito el chupete»",
           "type": "note"
+        },
+        {
+          "field": "sinopsis",
+          "type": "web",
+          "url": "https://inmarubiales.com/hasta-que-nos-quedemos-sin-estrellas/"
         }
       ],
       "verify": [
-        "synopsis",
         "year",
         "publisher",
         "pages",
@@ -1899,7 +1909,7 @@
         "isbn13",
         "publication"
       ],
-      "updatedAt": "2026-09-25"
+      "updatedAt": "2026-09-30"
     },
     {
       "id": "el-mapa-de-los-anhelos",
@@ -1933,7 +1943,7 @@
         "mean": null,
         "conflict": false
       },
-      "synopsis": null,
+      "synopsis": "Un asesino implacable que persigue al Sindicato se obsesiona con Lyla cuando sus destinos se cruzan. Mientras él se cree incapaz de sentir o redimirse, ella trastoca el rumbo de su misión y el oscuro mundo que los rodea.",
       "protagonists": [],
       "setting": [],
       "themes": [],
@@ -2095,7 +2105,7 @@
         "mean": null,
         "conflict": false
       },
-      "synopsis": null,
+      "synopsis": "Meses después de una noche que dejó a Caleb paralizado por el dolor, su familia intenta recomponerse y él necesita encontrar a Victoria. Ella busca reconstruir quién es y comprender la conexión que siente con él. Para ambos, enfrentarse al pasado es la única salida.",
       "protagonists": [],
       "setting": [],
       "themes": [],
@@ -2181,7 +2191,7 @@
         "mean": null,
         "conflict": false
       },
-      "synopsis": null,
+      "synopsis": "Jude Portman aprendió a hacerse invisible bajo la sombra de su madre, una estrella musical cuya muerte marcó su nacimiento, y el recelo de un pueblo que la considera de mala suerte. La llegada de Isaac le ofrece una mirada distinta y la posibilidad de escribir su propia historia.",
       "protagonists": [],
       "setting": [],
       "themes": [],
@@ -2267,7 +2277,7 @@
         "mean": null,
         "conflict": false
       },
-      "synopsis": null,
+      "synopsis": "Olivia imaginó Nueva York como el escenario de sus sueños, pero allí se enfrenta a gastos altos, empleos precarios y una vida cuesta arriba. Tras años lejos de casa, empieza a plantearse volver; en ese camino, la conexión inesperada con Enzo abre paso a un romance entre dos desconocidos.",
       "protagonists": [],
       "setting": [],
       "themes": [],
@@ -2335,7 +2345,7 @@
       "hea": "UNKNOWN",
       "cw": [],
       "spice": {
-        "level": 3.5,
+        "level": 4,
         "of": 5,
         "door": "UNKNOWN",
         "source": "author",
@@ -3098,18 +3108,22 @@
           "field": "series/publisher",
           "type": "web",
           "url": "https://www.penguinlibros.com/es/module/penguinlibros/productosautor?id=972539"
+        },
+        {
+          "field": "sinopsis",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/novela-romantica/367056-libro-el-emperador-dark-verse-3-9788466680844"
         }
       ],
       "verify": [
         "isbn13",
         "year",
         "pages",
-        "synopsis",
         "door",
         "hea",
         "cw"
       ],
-      "updatedAt": "2026-09-29"
+      "updatedAt": "2026-09-30"
     },
     {
       "id": "el-vencedor",
@@ -3148,7 +3162,7 @@
         "mean": null,
         "conflict": false
       },
-      "synopsis": null,
+      "synopsis": "Alessandro «Alfa» Villanova alcanzó el poder en la ciudad que una vez lo rechazó, pero su ascenso le costó todo. Cuando su camino se cruza con Zephyr de la Vega, ajena a su imperio criminal, nace un vínculo que amenaza con cambiar las reglas de ambos.",
       "protagonists": [],
       "setting": [
         "mafia"
@@ -3178,18 +3192,22 @@
           "field": "series/publisher",
           "type": "web",
           "url": "https://www.penguinlibros.com/es/module/penguinlibros/productosautor?id=972539"
+        },
+        {
+          "field": "sinopsis",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/novela-romantica/385090-libro-el-vencedor-dark-verse-4-9788466681940"
         }
       ],
       "verify": [
         "isbn13",
         "year",
         "pages",
-        "synopsis",
         "door",
         "hea",
         "cw"
       ],
-      "updatedAt": "2026-09-29"
+      "updatedAt": "2026-09-30"
     },
     {
       "id": "la-sombra",
@@ -3258,18 +3276,27 @@
           "field": "series/publisher",
           "type": "web",
           "url": "https://www.penguinlibros.com/es/module/penguinlibros/productosautor?id=972539"
+        },
+        {
+          "field": "sinopsis",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/novela-negra-misterio-y-thriller/384442-libro-la-sombra-dark-verse-5-9788466682541"
+        },
+        {
+          "field": "personajes y conflicto",
+          "type": "web",
+          "url": "https://es.babelio.com/livres/RuNyx-La-sombra/261880"
         }
       ],
       "verify": [
         "isbn13",
         "year",
         "pages",
-        "synopsis",
         "door",
         "hea",
         "cw"
       ],
-      "updatedAt": "2026-09-29"
+      "updatedAt": "2026-09-30"
     },
     {
       "id": "el-sindicato",
@@ -3308,7 +3335,7 @@
         "mean": null,
         "conflict": false
       },
-      "synopsis": null,
+      "synopsis": "Años después de que cuatro hombres y un negociador sellaran un pacto que dio forma a Tenebrae, el mundo criminal se ha vuelto aún más peligroso. Para sobrevivir, Tristan, Morana, Dante, Amara, Alfa, Zephyr, el Hombre Sombra y Lyla tendrán que afrontar juntos las consecuencias de aquel acuerdo.",
       "protagonists": [],
       "setting": [
         "mafia"
@@ -3338,18 +3365,22 @@
           "field": "series/publisher",
           "type": "web",
           "url": "https://www.penguinlibros.com/es/module/penguinlibros/productosautor?id=972539"
+        },
+        {
+          "field": "sinopsis",
+          "type": "web",
+          "url": "https://www.penguinlibros.com/es/novela-negra-misterio-y-thriller/545000-libro-el-sindicato-dark-verse-6-9788466683593"
         }
       ],
       "verify": [
         "isbn13",
         "year",
         "pages",
-        "synopsis",
         "door",
         "hea",
         "cw"
       ],
-      "updatedAt": "2026-09-29"
+      "updatedAt": "2026-09-30"
     },
     {
       "id": "sintomas-de-locura",
@@ -3695,7 +3726,7 @@
       "hea": "UNKNOWN",
       "cw": [],
       "spice": {
-        "level": 1.5,
+        "level": 2,
         "of": 5,
         "door": "UNKNOWN",
         "source": "author",
@@ -3773,7 +3804,7 @@
       "hea": "UNKNOWN",
       "cw": [],
       "spice": {
-        "level": 1.5,
+        "level": 2,
         "of": 5,
         "door": "UNKNOWN",
         "source": "author",
@@ -3809,10 +3840,14 @@
         {
           "field": "ISBN, editorial y fecha",
           "url": "https://www.penguinlibros.com/es/libros-romanticos-juveniles/387426-libro-sempiterno-edicion-especial-limitada-en-tapa-dura-y-con-cantos-tintados-bilogia-extranos-2-9788410396401"
+        },
+        {
+          "field": "sinopsis",
+          "type": "web",
+          "url": "https://www.penguinrandomhouse.com/books/803748/sempiterno--sempiternal-by-joana-marcus/"
         }
       ],
       "verify": [
-        "synopsis",
         "hea",
         "door",
         "protagonists",
@@ -3824,7 +3859,7 @@
           "url": "https://www.amazon.es/dp/8410396408"
         }
       ],
-      "updatedAt": "2026-09-29"
+      "updatedAt": "2026-09-30"
     },
     {
       "id": "los-ecos-de-jude",
@@ -3884,18 +3919,22 @@
         {
           "field": "editorial y año",
           "url": "https://www.penguinlibros.com/pe/179011-joana-marcus"
+        },
+        {
+          "field": "sinopsis",
+          "type": "web",
+          "url": "https://joanamarcus.com/biblioteca/los-ecos-de-jude/"
         }
       ],
       "verify": [
         "isbn13",
-        "synopsis",
         "hea",
         "door",
         "protagonists",
         "tropes"
       ],
       "buy": [],
-      "updatedAt": "2026-09-29"
+      "updatedAt": "2026-09-30"
     },
     {
       "id": "giulia-el-amor-y-un-punado-de-lavanda",
@@ -4087,7 +4126,7 @@
       "hea": "UNKNOWN",
       "cw": [],
       "spice": {
-        "level": 1.5,
+        "level": 2,
         "of": 5,
         "door": "UNKNOWN",
         "source": "author",
@@ -4125,11 +4164,15 @@
         {
           "field": "puesto nº 8 en la lista de BookTok España de marzo de 2026",
           "url": "https://www.infobae.com/espana/agencias/2026/04/22/tiktok-cifra-en-1166-millones-de-euros-los-ingresos-generados-en-espana-por-booktok/"
+        },
+        {
+          "field": "sinopsis",
+          "type": "web",
+          "url": "https://www.planetadelibros.com/libro-amor-fuera-de-serie/445253"
         }
       ],
       "verify": [
         "publication",
-        "synopsis",
         "hea",
         "door",
         "protagonists",
@@ -4137,7 +4180,7 @@
         "cw"
       ],
       "buy": [],
-      "updatedAt": "2026-09-29"
+      "updatedAt": "2026-09-30"
     },
     {
       "id": "saving-6",
@@ -5759,7 +5802,7 @@
       "hea": "UNKNOWN",
       "cw": [],
       "spice": {
-        "level": 1.5,
+        "level": 2,
         "of": 5,
         "door": "UNKNOWN",
         "source": "author",
@@ -5826,7 +5869,7 @@
       "hea": "UNKNOWN",
       "cw": [],
       "spice": {
-        "level": 1.5,
+        "level": 2,
         "of": 5,
         "door": "UNKNOWN",
         "source": "author",
@@ -5892,7 +5935,7 @@
       "hea": "UNKNOWN",
       "cw": [],
       "spice": {
-        "level": 1.5,
+        "level": 2,
         "of": 5,
         "door": "UNKNOWN",
         "source": "author",

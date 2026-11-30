@@ -428,7 +428,7 @@ function buyBlock(b) {
   return `<section class="mt-10" aria-labelledby="comprar-title">
   <h2 id="comprar-title" class="text-xs font-semibold uppercase tracking-[.25em] text-gold">Si te apetece tenerlo</h2>
   <div class="mt-3 flex flex-wrap gap-2">${enlaces
-    .map((l) => `<a class="btn" href="${esc(l.href)}" rel="nofollow noopener sponsored" target="_blank">${esc(l.label)}</a>`)
+    .map((l) => `<a class="btn${esDeAmazon(l.href) ? ' btn-amazon' : ''}" href="${esc(l.href)}" rel="nofollow noopener sponsored" target="_blank">${esc(l.label)}</a>`)
     .join('')}</div>
 </section>`;
 }
@@ -605,26 +605,26 @@ ${schema ? jsonLd(schema) : ''}${head}
 <body class="min-h-screen text-stone-100 grain">
 <a href="#contenido" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-xl focus:bg-velvet-600 focus:px-4 focus:py-2">Saltar al contenido</a>
 
-<header class="sticky top-0 z-30 border-b border-white/10 bg-ink/85 backdrop-blur-xl">
-<div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
-<a href="/" class="flex shrink-0 items-center gap-2.5" aria-label="${esc(cfg.siteName)}, inicio">
-<img src="/assets/icons/mark-128.png" alt="" width="36" height="36" class="h-9 w-9">
-<span class="font-display text-lg tracking-wide">${esc(cfg.siteName)}</span>
+<header class="site-header sticky top-0 z-40 border-b border-white/10 bg-ink/85 backdrop-blur-xl">
+<div class="mx-auto flex max-w-7xl items-center justify-between gap-0.5 px-2 py-1.5 sm:gap-3 sm:px-6 sm:py-3 lg:px-8">
+<a href="/" class="flex shrink-0 items-center gap-2" aria-label="${esc(cfg.siteName)}, inicio">
+<img src="/assets/icons/mark-128.png" alt="" width="36" height="36" class="h-8 w-8 sm:h-9 sm:w-9">
+<span class="hidden font-display text-lg tracking-wide sm:inline">${esc(cfg.siteName)}</span>
 </a>
 <nav class="hidden items-center gap-6 text-sm text-stone-400 md:flex" aria-label="Navegación principal">
 ${cfg.nav.map((n) => `<a class="transition hover:text-stone-100" href="${n.href}">${esc(n.label)}</a>`).join('')}
 </nav>
-<div class="flex items-center gap-2">
-<a href="/#estanteria" class="btn btn-ghost">${ICON.book}Mi estantería</a>
-<button id="menu-toggle" class="btn btn-ghost md:hidden" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+<div class="flex items-center gap-0.5 sm:gap-2">
+<a href="/#estanteria" class="btn btn-ghost !px-2 sm:!px-3.5" aria-label="Mi estantería" title="Mi estantería">${ICON.book}<span class="hidden sm:inline">Mi estantería</span></a>
+<button id="menu-toggle" class="btn btn-primary !px-3 sm:!px-3.5 md:hidden" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
 <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
 <span class="ml-1.5 text-sm">Menú</span>
 </button>
 </div>
 </div>
 <nav id="mobile-menu" class="hidden border-t border-white/10 bg-ink/95 md:hidden" aria-label="Navegación móvil">
-<div class="mx-auto max-w-7xl px-4 py-3 sm:px-6">
-${cfg.nav.map((n) => `<a class="block py-2 text-sm text-stone-300 transition hover:text-white" href="${n.href}">${esc(n.label)}</a>`).join('')}
+<div class="mx-auto max-w-md px-3 py-2 sm:px-6">
+${cfg.nav.map((n) => `<a class="block py-2.5 text-sm text-stone-300 transition hover:text-white" href="${n.href}">${esc(n.label)}</a>`).join('')}
 </div>
 </nav>
 </header>
@@ -788,11 +788,11 @@ function homePage() {
     <p class="text-xs leading-5 text-stone-500">Elige uno. Al pulsar otro, este se apaga.</p>
     <div>
       <p class="mb-2 text-xs uppercase tracking-widest text-stone-500">Nivel de spicy</p>
-      <div class="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0" role="group" aria-label="Filtrar por nivel de spicy">${spicyFilters}</div>
+      <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrar por nivel de spicy">${spicyFilters}</div>
     </div>
     <div>
       <p class="mb-2 text-xs uppercase tracking-widest text-stone-500">Género</p>
-      <div class="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0" role="group" aria-label="Filtrar por género">${genreChips}</div>
+      <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrar por género">${genreChips}</div>
     </div>
     <div>
       <p class="mb-2 text-xs uppercase tracking-widest text-stone-500">Cómo acaba</p>
@@ -1092,7 +1092,7 @@ ${CRUMBS(crumb)}
 <div class="grid gap-8 lg:grid-cols-[minmax(0,19rem)_minmax(0,1fr)]">
 
 <div class="lg:sticky lg:top-24 lg:self-start">
-<div class="overflow-hidden rounded-2xl border border-white/10">${coverImg(b, { sizes: '(min-width:1024px) 19rem, 55vw', eager: true })}</div>
+<div class="mx-auto max-w-[12rem] overflow-hidden rounded-2xl border border-white/10 sm:max-w-[15rem] lg:mx-0 lg:max-w-none">${coverImg(b, { sizes: '(min-width:1024px) 19rem, (min-width:640px) 15rem, 12rem', eager: true })}</div>
 ${b.cover?.credited ? `<p class="mt-2 text-[10px] leading-4 text-stone-600">Imagen: ${esc(b.cover.credited)}. <a class="link" href="/portadas/">Detalles</a></p>` : ''}
 <div class="mt-4" data-book-state="${b.id}"></div>
 </div>
@@ -1122,7 +1122,7 @@ ${(() => {
   ${deDondeElFinal(b)}
 
 ${b.synopsis
-    ? `<section class="mt-8" aria-labelledby="sinopsis-title"><h2 id="sinopsis-title" class="text-xs font-semibold uppercase tracking-[.25em] text-gold">Sinopsis</h2><p class="mt-3 text-base leading-8 text-stone-300">${esc(b.synopsis)}</p></section>`
+    ? `<section class="mt-8" aria-labelledby="sinopsis-title"><h2 id="sinopsis-title" class="text-xs font-semibold uppercase tracking-[.25em] text-gold">Sinopsis</h2>${b.synopsis.split(/\n{2,}/).map((paragraph, index) => `<p class="mt-3 text-base leading-8 text-stone-300">${index === 0 && b.synopsisLead === paragraph ? `<strong class="font-semibold text-stone-100">${esc(paragraph)}</strong>` : esc(paragraph)}</p>`).join('')}</section>`
     : `<p class="mt-8 rounded-xl border border-dashed border-white/15 p-4 text-sm leading-6 text-stone-400">La sinopsis todavía no está documentada. Si la tienes a mano, <a class="link" href="/contacto/">mándala</a> y la metemos con tu nombre si quieres.</p>`}
 
 ${(b.tropes || []).length
@@ -1862,8 +1862,6 @@ writeFileSync(
 `,
   'utf8',
 );
-
-writeFileSync(join(dist, '_redirects'), `/autoras/*   /autoras/:splat   301\n`, 'utf8');
 
 /* ---------- resumen ---------- */
 
