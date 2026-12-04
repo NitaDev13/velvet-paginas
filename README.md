@@ -2,7 +2,7 @@
 
 > Tu próxima historia, ya filtrada.
 
-Velvet Páginas es un catálogo web de novela romántica, erótica, dark romance y romantasy. Permite buscar lecturas por nivel de spicy, trope, género, tipo de final y contenido, y organizar tu estantería personal con notas y etiquetas.
+Velvet Páginas es un catálogo web de novela romántica, dark romance y romantasy. Permite buscar lecturas por nivel de spicy, trope, género, tipo de final y contenido, y organizar tu estantería personal con notas y etiquetas.
 
 ---
 
