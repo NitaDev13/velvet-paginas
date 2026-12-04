@@ -94,7 +94,7 @@ npm run dev        # build y servidor local en http://localhost:4321
 
 ## Créditos
 
-Velvet Páginas es un proyecto personal de **Tania Algarra**, programadora y autora de novela romántica y erótica.
+Velvet Páginas es un proyecto personal de **Tania Algarra**, programadora y autora.
 
 Este proyecto es el resultado de un intenso trabajo de conceptualización, curación de contenidos y desarrollo personal. Para la optimización técnica, estructuración de datos y soporte en el código, se ha contado con la asistencia colaborativa de Open Code.
 
